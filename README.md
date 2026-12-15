@@ -198,16 +198,15 @@ The notebook never installs packages itself. A silent `pip install` at run time 
 
 Ideas for next steps: an LLM-generated instruction set with human spot checks, mixing 5 to 10 % general text into CPT, a human-written test set, and the optional multi-adapter router with `set_adapter()`.
 
-## Contribution
+## Team
 
-| Member | Roll no. / ID | Contribution |
+| Member | Roll no. / ID | 
 |---|---|---|
-| _Name 1_ | _ID_ | _e.g. data collection and cleaning (Step 1)_ |
-| _Name 2_ | _ID_ | _e.g. tokenisation, packing and CPT (Steps 2 to 4)_ |
-| _Name 3_ | _ID_ | _e.g. evaluation (Step 5) and report_ |
-| _Name 4_ | _ID_ | _e.g. instruction dataset and QLoRA (Part B)_ |
+| Sanjay Sharma | 2025aa05398 | 
+| M S Raghunandan | 2025aa05153 | 
+| Powar Kartik Umesh | 2025aa05153 | 
+| K V N Sairaam Reddy | 2025aa05153 | 
 
-**Guide:** _Instructor name_
 
 Contributions are welcome through issues and pull requests. Please keep the notebook runnable top to bottom, re-run it before committing so the stored outputs match the code, and do not commit model weights.
 
