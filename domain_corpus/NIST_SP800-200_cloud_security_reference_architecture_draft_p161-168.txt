@@ -1,0 +1,1033 @@
+12 ANNEX E: MAPPING OF THE ARCHITECTURAL COMPONENTS
+
+CONSUMER PROVIDER BROKER CARRIER AUDITOR
+
+• Secure Cloud Consumption / Service Management [=B+C+I+O]
+
+• Secure Cloud Provisioning / Service Management [=B+C+I]
+
+• Secure Cloud Service Management [=B+C+I]
+
+• Secure Transport Support [T]
+
+• Secure Auditing Environment [E] o Secure Business / Payments Support [B] o Secure Business Support [B] o Secure Business Support [B]
+
+o Secure Consumption / Configuration [C] o Secure Provisioning / Configuration [C] o Secure Provisioning / Configuration [C] o Secure Portability/ Interoperability [I] o Secure Portability / Interoperability [I] o Secure Portability / Interoperability [I] o Secure Organizational Support [O]
+
+• Secure Cloud Ecosystem Orchestration [=L]
+
+• Secure Cloud Ecosystem Orchestration [=L]
+
+• Secure Cloud Ecosystem Orchestration [=L] o Secure Service Layers [L] o Secure Service Layers [L]
+
+o Secure Functional Layers [L] o Secure Resource Abstraction & Control Layer [R]
+
+• Secure Cloud Aggregation [=C2+I2]
+
+o Secure Physical Resource Layers [P] o Secure Provisioning / Configuration [aC]
+
+o Secure Portability/Interoperability [aI]
+
+• Secure Cloud Arbitrage [cA]
+
+• Secure Cloud Intermediation [cI]
+
+Table 6: Cloud Actors’ Architectural Components
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+BOSS Compliance Intellectual Property Protection B
+
+B
+
+L
+
+B
+
+E BOSS Data Governance Handling/ Labeling/ Security Policy
+
+C I
+
+L
+
+B
+
+L
+
+B
+
+cI
+
+E BOSS Data Governance Clear Desk Policy B
+
+B
+
+E BOSS Data Governance Rules for Information Leakage Prevention
+
+B
+
+B C
+
+L
+
+I L aC aI cA cI
+
+T
+
+ITOS IT Operations Resource Management
+
+B
+
+B C I L
+
+C
+
+L aC
+
+cA cI
+
+E
+
+B
+
+Presentation Presentation Modality Consumer Service Platform
+
+O
+
+I L
+
+Presentation Presentation Modality Enterprise Service Platform
+
+L
+
+I L
+
+Presentation
+
+Presentation
+
+Presentation
+
+Presentation Presentation Platform Endpoints
+
+C
+
+L
+
+I
+
+Presentation
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+Presentation
+
+Presentation
+
+Presentation
+
+Presentation
+
+Infrastructur e Services Virtual Infrastructure: Storage Virtualization Block-Based Virtualization
+
+C
+
+L
+
+L R P
+
+E S & RM Privilege Management Infrastructure Privilege Usage Management
+
+L
+
+C
+
+L
+
+I L aC aI cA cI
+
+T
+
+S & RM Infrastructure Protection Server
+
+C
+
+L
+
+C
+
+L
+
+P
+
+cA cI
+
+E S & RM
+
+S & RM Infrastructure Protection Endpoint
+
+C
+
+C
+
+L
+
+P
+
+T
+
+E S & RM
+
+S & RM
+
+S & RM Infrastructure Protection Network
+
+C
+
+L
+
+C
+
+L
+
+P
+
+T
+
+E S & RM
+
+S & RM
+
+S & RM Infrastructure Protection Application
+
+C
+
+L
+
+C
+
+L
+
+P
+
+cA cI
+
+E S & RM
+
+S & RM
+
+cA cI
+
+S & RM Data Protection Data Lifecycle Management
+
+I
+
+L
+
+C I L
+
+P
+
+C I L aC aI cA cI
+
+E S & RM
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+S & RM Data Protection Intellectual Property Prevention
+
+B
+
+L
+
+C I L
+
+P
+
+B
+
+E S & RM Policies and Standards Role Based Awareness
+
+C
+
+C
+
+P
+
+C
+
+aC
+
+cI
+
+BOSS Human Resource Security Employee Awareness B
+
+I
+
+B
+
+P B
+
+E BOSS Security Monitoring Market Threat Intelligence
+
+L
+
+B
+
+L
+
+L
+
+cA cI
+
+BOSS Security Monitoring Knowledge Base
+
+I
+
+L
+
+B
+
+L
+
+cA cI
+
+E S & RM Governance Risk & Compliance Technical Awareness and Training
+
+B
+
+C
+
+L
+
+P
+
+L
+
+cA cI
+
+E BOSS Compliance Audit Planning & Internal Audits
+
+B
+
+B C I
+
+P
+
+L
+
+cA cI
+
+T
+
+BOSS
+
+BOSS Security Monitoring Event Mining
+
+C I
+
+C I L
+
+I L
+
+aI cA cI
+
+BOSS Security Monitoring Event Correlation
+
+C I
+
+C I L
+
+I L
+
+aI cA cI
+
+T
+
+E BOSS Security Monitoring Email Journaling
+
+L
+
+C
+
+L
+
+E
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+BOSS Security Monitoring User Behaviors and Profile Patterns
+
+C I
+
+C
+
+L
+
+L
+
+cA cI
+
+BOSS Legal Services E-Discovery
+
+C I
+
+B C I L
+
+P
+
+B
+
+E BOSS Legal Services Incident Response Legal Preparation
+
+C I
+
+B C I L
+
+B
+
+E BOSS Internal Investigations Forensic Analysis
+
+C
+
+L B C I L
+
+I L
+
+aI cA cI
+
+BOSS Internal Investigations e-Mail Journaling
+
+L
+
+B
+
+R
+
+ITOS Service Delivery Information Technology Resiliency
+
+B C I
+
+C I L
+
+P
+
+I L
+
+aI cA cI
+
+T
+
+E ITOS
+
+L
+
+cA cI
+
+ITOS Service Support Configuration Management
+
+B C I
+
+C I
+
+P
+
+L
+
+cA cI
+
+ITOS Service Support Problem Management
+
+B C I
+
+C I L
+
+P
+
+I L
+
+aI cA cI
+
+T
+
+ITOS
+
+Information BOSS Audit Findings
+
+O
+
+B
+
+L
+
+cA cI
+
+Information Security Monitoring eDiscovery Events
+
+B
+
+I
+
+L
+
+B C I L
+
+P
+
+B
+
+Infrastructur e Services Internal Infrastructure: Network Authoritative Time Source
+
+L
+
+C I L R P
+
+I L
+
+aI cA cI
+
+T
+
+S & RM Governance Risk & Compliance Compliance Management
+
+O
+
+B C I L
+
+P
+
+L
+
+cA cI
+
+T
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+S & RM Governance Risk & Compliance Audit Management
+
+O
+
+B
+
+L
+
+L
+
+cA cI
+
+T
+
+E S & RM Threat and Vulnerability Management Compliance Testing
+
+O
+
+C I L
+
+P
+
+L
+
+cA cI
+
+E
+
+BOSS Compliance Independent Audits
+
+B
+
+L
+
+B
+
+I
+
+P
+
+L
+
+cA cI
+
+T
+
+BOSS Compliance Third Party Audits
+
+B
+
+L
+
+B
+
+I
+
+P
+
+L
+
+cA cI
+
+T
+
+Information Reporting Dashboard
+
+I O L
+
+B C
+
+L
+
+P
+
+L
+
+cA cI
+
+Information Reporting Data Mining
+
+O
+
+B C
+
+L
+
+P
+
+L
+
+cA cI
+
+Information Reporting Reporting Tools
+
+O
+
+B
+
+L
+
+cA cI
+
+T
+
+Information Reporting Business Intelligence
+
+B
+
+O
+
+B
+
+B
+
+E Information ITOS Problem Management
+
+B
+
+O
+
+C I L
+
+I L
+
+aI cA cI
+
+T
+
+S & RM Policies and Standards Best Practices & Regulatory Correlation
+
+O
+
+B C
+
+L
+
+P
+
+L
+
+cA cI
+
+T
+
+ITOS IT Operations Portfolio Management
+
+C
+
+B
+
+ITOS Service Delivery Asset Management
+
+B C
+
+L
+
+B C I
+
+P
+
+L
+
+cA cI
+
+ITOS Service Support Configuration Management B C I
+
+C I L
+
+P
+
+C
+
+L aC
+
+cA cI
+
+E ITOS
+
+ITOS
+
+ITOS Service Support
+
+B C
+
+L
+
+C
+
+P
+
+L
+
+cA cI
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+ITOS Knowledge Management
+
+E ITOS
+
+ITOS Service Support Change Management
+
+C
+
+C I L
+
+P
+
+C
+
+aC
+
+ITOS
+
+ITOS
+
+ITOS
+
+ITOS Service Support Release Management
+
+C
+
+C I L
+
+P
+
+C
+
+aC
+
+ITOS Support Management
+
+Application Security Knowledge Lifecycle Attack Patterns
+
+L
+
+C
+
+L
+
+E Application Connectivity & Delivery
+
+L
+
+I L
+
+Information Service Delivery Service Catalog
+
+B
+
+L
+
+B
+
+I
+
+P
+
+Information Service Delivery SLA ́s
+
+B
+
+B C I L
+
+P
+
+T
+
+Information ITOS CMDB
+
+C I O L
+
+C I L
+
+Information ITOS Change Management
+
+O
+
+C I L
+
+T
+
+Information Service Support Configuration Rules (Metadata)
+
+C
+
+O
+
+C I
+
+P
+
+Information Service Support CMDB
+
+I
+
+L
+
+C
+
+P
+
+Information Service Support Change Logs
+
+C
+
+O
+
+C I
+
+P
+
+T
+
+Information Security Monitoring Compliance Monitoring
+
+C
+
+O
+
+C I L
+
+P
+
+L
+
+cA cI
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+Information Security Monitoring Privilege Usage Events
+
+C
+
+O
+
+C
+
+L
+
+P
+
+L
+
+cA cI
+
+Infrastructur e Services Internal Infrastructure: Servers
+
+L
+
+P
+
+S & RM InfoSec Management Capability Mapping B
+
+O
+
+B
+
+I L
+
+P B C
+
+T E S & RM Infrastructure Protection Endpoint
+
+C
+
+O
+
+B
+
+L
+
+P
+
+B C
+
+T
+
+E S & RM Data Protection Intellectual Property Prevention (Protection?)
+
+B
+
+O
+
+B C
+
+L
+
+P
+
+E S & RM Policies and Standards Operational Security Baselines & Job Aid Guidance
+
+P
+
+E
+
+BOSS Operational Risk Management Business Impact Analysis & Business Continuity
+
+B
+
+I L
+
+T
+
+E BOSS
+
+ITOS IT Operations DRP
+
+B C
+
+C I L
+
+P
+
+B
+
+ITOS Service Support Configuration Management
+
+B C
+
+C I L
+
+Information Service Delivery Recovery Plans
+
+O L
+
+B C I L
+
+P

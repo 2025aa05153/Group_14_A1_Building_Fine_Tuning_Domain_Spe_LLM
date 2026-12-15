@@ -1,0 +1,837 @@
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+Infrastructur e Services Internal Infrastructure: Availability
+
+C I
+
+P
+
+T
+
+Information BOSS Human Resources Data (Employees & Contractors) B
+
+O L
+
+C I L
+
+P
+
+T
+
+Information Security Monitoring Authorization, Authentication, ACL & CRL Events
+
+B
+
+O L
+
+C I L
+
+P
+
+Information User Directory Directory Services (Active, LDAP, Virtual, Meta) Repositories (X.500, DBMS), Registry and Location Services
+
+O L
+
+C I L
+
+aC
+
+Information
+
+Information
+
+Information
+
+Information
+
+Information
+
+Information
+
+Information
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+Information
+
+S & RM Privilege Management Infrastructure Identity Management
+
+C
+
+L
+
+C I L
+
+P
+
+B
+
+aC
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM Privilege Management Infrastructure Authorization
+
+C
+
+L
+
+C I L
+
+P
+
+B
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM
+
+S & RM Privilege Management Infrastructure Privilege Usage Management
+
+L
+
+C I L
+
+P
+
+L
+
+S & RM
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+S & RM Threat and Vulnerability Management Compliance Testing
+
+L
+
+C
+
+L
+
+P
+
+E BOSS Operational Risk Management Crisis Management
+
+B
+
+B C I L
+
+T
+
+E BOSS Operational Risk Management Risk Management Framework
+
+B
+
+C I
+
+E BOSS Operational Risk Management Independent Risk Management
+
+B
+
+B C I L
+
+T
+
+E BOSS Security Monitoring Database Monitoring
+
+I
+
+L
+
+C I L
+
+P
+
+BOSS Security Monitoring Application Monitoring
+
+I
+
+L
+
+C I L
+
+P
+
+BOSS Security Monitoring Endpoint Monitoring
+
+I
+
+L
+
+C I
+
+P
+
+BOSS Security Monitoring Cloud Monitoring
+
+I
+
+L B C
+
+L
+
+P B
+
+L
+
+ITOS Service Support Incident Management
+
+B
+
+L
+
+B C
+
+L
+
+P
+
+B
+
+T
+
+E ITOS
+
+ITOS
+
+ITOS
+
+ITOS Service Support Problem Management
+
+B
+
+L
+
+B C
+
+L
+
+P
+
+T
+
+ITOS
+
+B
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+ITOS Service Support Knowledge Management
+
+C
+
+L
+
+B C
+
+L
+
+P
+
+E Information ITOS Incident Management
+
+I
+
+L
+
+B
+
+L
+
+T
+
+Information Service Support Service Events
+
+L
+
+B C
+
+L
+
+P
+
+B
+
+T
+
+S & RM Infrastructure Protection Endpoint
+
+C
+
+O
+
+C
+
+L
+
+P
+
+B
+
+T
+
+E ITOS Service Support Change Management & Release Management
+
+C I
+
+C I L
+
+P
+
+ITOS
+
+Infrastructur e Services Internal Infrastructure: Patch Management Service Discovery
+
+C
+
+R P
+
+T
+
+Infrastructur e Services Internal Infrastructure: Equipment Maintenance
+
+C
+
+P
+
+T
+
+BOSS Data Governance Secure Disposal of Data
+
+C I
+
+L
+
+C
+
+L
+
+E Infrastructur e Services Internal Infrastructure: Storage
+
+C
+
+L
+
+P
+
+E
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+Infrastructur e Services Virtual Infrastructure: Storage Virtualization Block-Based Virtualization
+
+L
+
+L R P
+
+S & RM Infrastructure Protection Endpoint B C
+
+O
+
+L
+
+P
+
+T E Infrastructur e Services Internal Infrastructure: Facility Security Controlled Physical Access
+
+L
+
+P
+
+E Infrastructur e Services
+
+Infrastructur e Services
+
+Infrastructur e Services
+
+Infrastructur e Services Internal Infrastructure: Facility Security Asset Handling
+
+C
+
+C
+
+P
+
+E Infrastructur e Services
+
+Infrastructur e Services
+
+Infrastructur e Services Internal Infrastructure: Facility Security Environmental Risk Management
+
+C
+
+L
+
+P
+
+E Infrastructur e Services
+
+Infrastructur e Services
+
+S & RM InfoSec Management Residual Risk Management
+
+C I
+
+C
+
+L
+
+P
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+BOSS Human Resource Security Employment Agreement, Background Screening & Employee Termination
+
+B
+
+L
+
+L
+
+P
+
+B
+
+E BOSS
+
+BOSS
+
+BOSS Human Resource Security Job Descriptions, Roles and Responsibilities & Employee Code of Conduct
+
+B
+
+L
+
+P
+
+B
+
+E BOSS
+
+BOSS
+
+BOSS Compliance Information Systems Regulatory Mapping
+
+B
+
+C I L
+
+P
+
+T
+
+E BOSS Data Governance Data Ownership - Personnel Responsibilities/ Stewardship
+
+C I
+
+B
+
+I L
+
+E BOSS Data Governance Data Classification
+
+B C I
+
+L
+
+B
+
+I L
+
+E Information BOSS Data Classification B C I
+
+L B
+
+I L
+
+Information Data Governance Risk Assessments
+
+C
+
+L
+
+B
+
+I
+
+T
+
+Information Risk Management Risk Assessments
+
+C
+
+L
+
+B
+
+L
+
+T
+
+Information Risk Management Business Impact Assessment.
+
+B
+
+O L
+
+B
+
+L
+
+L
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+Information Risk Management Vendor - Risk Assessment (VRA)
+
+O
+
+B
+
+L
+
+L
+
+E Information Risk Management Threats Vulnerability Management Testing (TVM)
+
+C I O
+
+B C I L R
+
+L
+
+T
+
+S & RM Governance Risk & Compliance Policy Management
+
+O
+
+B
+
+L
+
+T
+
+E S & RM
+
+S & RM InfoSec Management Risk Dashboard
+
+O
+
+B
+
+L
+
+P
+
+S & RM Threat and Vulnerability Management Vulnerability Management & Threat Management
+
+L
+
+C I L
+
+P
+
+L aC aI
+
+E
+
+Threat and Vulnerability Management Penetration Testing
+
+L
+
+C
+
+L
+
+P
+
+L aC aI
+
+E
+
+S & RM Policies and Standards Data/ Asset Classification
+
+O
+
+L
+
+P
+
+E BOSS Security Monitoring Managed (Outsourced) Security Services
+
+B
+
+L
+
+C
+
+L
+
+BOSS Legal Services Contracts
+
+B
+
+B
+
+I L
+
+B
+
+E ITOS Service Delivery Asset Management
+
+B
+
+B C
+
+P
+
+T
+
+ITOS Service Support Incident Management
+
+B C I
+
+B C
+
+L
+
+P
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+Application Security Knowledge Lifecycle Security Design Patterns & Security Application Framework - ACEG
+
+L
+
+C I L
+
+E Application
+
+Application Development Processes Self Service
+
+L
+
+C
+
+L
+
+T
+
+E Application
+
+Application
+
+Application Development Processes Software Quality Assurance
+
+O L
+
+L
+
+E Application Integration Middleware
+
+C I
+
+L
+
+I L R
+
+Information Service Delivery OLAs
+
+O L
+
+B C
+
+P
+
+Information Data Governance Non-Production Data
+
+I
+
+C I L
+
+P
+
+B
+
+S & RM Governance Risk & Compliance Vendor Management
+
+B
+
+B C I L
+
+P
+
+B
+
+E S & RM Data Protection Data Lifecycle Management
+
+L
+
+B C I L
+
+P
+
+E S & RM Policies and Standards Technical Security Standards
+
+O
+
+L
+
+P
+
+T E BOSS Security Monitoring Honey Pot
+
+C
+
+L

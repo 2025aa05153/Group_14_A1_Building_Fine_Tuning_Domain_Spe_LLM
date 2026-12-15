@@ -1,0 +1,91 @@
+The definitions of the designations “X,” “A,” and “B,” are provided in Section 3.1. As applied here, if the Consumer has an X for a Security Component and the Provider has an A, then this combination is interpreted as a case where the Consumer has the most responsibility for implementing the controls associated with this Security Component. If both the Consumer and the Provider have an X, it means that both Actors share the responsibility to implement that particular Component for the service type being discussed. However, if the Provider has an X while the Consumer has an A for a Security Component, it means that the Provider is fully responsible for implementing the security controls associated with the Security Component for securing the data migrated to the cloud. In the example in Table 4, the vector (XA, XA, AX) shown means that for this Security Component, the Consumer has “X” for IaaS, “X” for PaaS, and “A” for SaaS, meaning that it is the Consumer’s responsibility to implement that Component in an IaaS or PaaS cloud and that the Security Component can only be implemented by the Provider for SaaS. When using SaaS, the Consumer can at most implement this Security Component for internal administrative functions. The same vector (XA, XA, AX), indicates that the Provider has “A” for IaaS, “A” for PaaS, and “X” for SaaS, meaning that, for IaaS or PaaS, the Security Component can only be implemented internally by the Provider for its own administrative reasons and not to secure a Consumer’s data or services, while the Provider is solely responsible for that same Security Component in SaaS. The next step after extracting the vectors is to quantify their components, in terms of how much control a Consumer is transferring to the Provider. This means assigning numerical values to each of the components of the vector, according to how much control the Consumer has over the implementation of a particular Security Component. Specifically, the components are assigned the following numerical values from 0 to 1, based on requirements for negotiation and SLA specification between Consumer and Provider: XA = 0, XX = 0.5, and AX = 1. XA = 0 means the Consumer has full control over the implementation of the Security Component, and AX = 1 means the Consumer needs to negotiate with the Provider requirements for the implementation of the Security Component to ensure the Consumer’s accountability needs are met. The “least responsibility” vector (AA AA AA) and the vector derived from empty cells do not have any numerical values assigned to them since they represent a Security Component implemented for administrative functions that resides with the respective system owners and are independent of the Consumer’s application(s) or service(s) migrated to the cloud. For each vector, the numerical values of each component are added to determine the overall numerical value of the vector that is then represented in the heat map using the legend presented in Fig. 11. This provides a visual indicator of which Security Components can be handled by the Consumer and which ones need to be addressed in contracts with Providers and/or Brokers. A generic heat map generated using the data aggregated for a Public cloud following the approach described above is provided in Annex C as an example. Similar heat maps can be generated for all other types of clouds based on similar data collected, aggregated and validated (e.g., Private, Hybrid)
+
+4 SECURITY REFERENCE ARCHITECTURE: FORMAL MODEL 4.1 OVERVIEW OF THE FORMAL MODEL The SRA formal model is derived from the NIST RA described in NIST SP 500-292, NIST Cloud Computing Reference Architecture, which is illustrated in Fig. 13 below with the latest updates included. The SRA formal model indicates that each of the Architectural Components identified in the NIST RA should be secured by implementing the appropriate SRA Security Components and associated NIST SP 800-53 security controls, as necessary. It is important to reiterate that even though the SRA only maps the Security Components to NIST SP 800-53 security control families in this document, the final goal for a Consumer is to identify the precise set of security controls that best address security needs and FISMA compliance for its specific use case.
+
+Figure 13: NIST Cloud Computing Reference Architecture (updated) The SRA formal model presented in Figure 14 below depicts, in a layered representation, the cloud Actors in the background and the Architectural Components defined for each Actor in the foreground. The Architectural Components and Sub-Components are stretched across multiple Actors when different Actors could perform similar or identical functions. For example, “Secure Provisioning and Configuration” is an Architectural Sub-Component indicating a service both Providers and Technical Brokers could implement as part of “Secure Cloud Service Management.” Additionally, the Technical Broker could offer “Secure Service Aggregation” to its customers. The technical configuration and provisioning aspects associated with the aggregation are represented in the diagram by stretching the “Secure Provisioning and Configuration” Architectural Sub-Component across the graphical
+
+representation of the “Secure Service Aggregation” Architectural Component. It is also important to note that the Consumer could implement “Secure Configuration” as part of “Secure Cloud Consumption Management” when needed to complement the services offered by the Provider and/or Technical Broker.
+
+Figure 14: Formal Model - Security Reference Architecture The hierarchical list of all Architectural Components and Sub-Components is as follows: Cloud Consumer
+
+• Secure Cloud Consumption Management o Secure Configuration o Secure Portability and Interoperability o Secure Business Support o Secure Organizational Support
+
+• Secure Cloud Ecosystem Orchestration
+
+• Secure Functional Layers Cloud Provider
+
+• Secure Cloud Service Management o Secure Provisioning and Configuration o Secure Portability and Interoperability
+
+o Secure Business Support
+
+• Secure Cloud Ecosystem Orchestration o Secure Physical Resource Layer (Hardware & Facility) – only for a Primary Provider o Secure Resource Abstraction and Control Layer (Hardware & Facility) – only for a Primary Provider o Secure Deployment & Service Layers Cloud Carrier
+
+• Secure Transport Support Cloud Auditor
+
+• Secure Auditing Environment Cloud Broker
+
+• Secure Cloud Service Management o Secure Provisioning and Configuration – only for a Technical Broker o Secure Portability and Interoperability – only for a Technical Broker o Secure Business Support
+
+• Secure Cloud Ecosystem Orchestration – only for a Technical Broker o Secure Service Layers
+
+• Secure Service Aggregation o Secure Provisioning and Configuration (technical aspects of aggregation) – only for a Technical Broker o Secure Portability and Interoperability (technical aspects of aggregation) – only for a Technical Broker
+
+• Secure Service Intermediation o Secure Provisioning and Configuration
+
+• Secure Service Arbitrage o Secure Provisioning and Configuration The Architectural Components and Sub-Components are introduced and discussed for each Actor in the subsections below. Annex B of this document presents a matrix that maps the high-level Security Components, and with them the NIST SP 800-53 security control families, to the Architectural Components and SubComponents defined for each Actor. For instance, the “Policy and Standards – Role-based Awareness” Security Component is mapped to the Consumer’s “Secure Cloud Consumption Management” Architectural Component, in particular the “Secure Consumption/Configuration” Architectural Sub-Components, indicating that the Consumer is required to address the secure processes and policies. 4.2 CONSUMER - ARCHITECTURAL COMPONENTS NIST SP 500-292, NIST Cloud Computing Reference Architecture identifies the Provider’s and Broker’s services based on the areas in which the Actors conduct their activities. Our publication
+
+leverages the services described for each Actor in NIST SP 500-292 to define the Architectural Components of the SRA. Since the NIST RA lacks an introduction to and analysis of the Consumer’s responsibilities and functions, our publication contains the first introduction and description of the Consumer’s Architectural Components. These Components are derived from the Consumer’s responsibilities and functions in orchestrating a cloud Ecosystem and have no equivalent components in the NIST RA. The Consumer’s Architectural Components complement the Provider’s and Broker’s Architectural Components as derived from the NIST RA. Figure 15 highlights the Consumer on the SRA formal model diagram. The cloud Consumer’s Architectural Components are:
+
+• Secure Cloud Consumption Management o Secure Configuration o Secure Portability/Interoperability o Secure Business Support o Secure Organizational Support
+
+• Secure Cloud Ecosystem Orchestration o Functional Layer
+
+Figure 15: SRA – Cloud Consumer
+
+The following subsections discuss each of the Consumer’s Architectural Components. 4.2.1 SECURE CLOUD CONSUMPTION MANAGEMENT The Secure Cloud Consumption Management Architectural Component includes all of the functions that are necessary for the management and operations of the service used by the Consumers. The Secure Cloud Consumption Management component can be described from the following perspectives:
+
+• Secure business support requirements
+
+• Secure provisioning and configuration requirements
+
+• Secure portability and interoperability requirements
+
+• Secure organizational support (including organization processes, policies, and procedures) These lead to the following main Architectural Sub-Components:
+
+• Secure Business Support (B)
+
+• Secure Configuration (C)
+
+• Secure Portability/Interoperability (I)
+
+• Secure Organizational Support (O) These four Architectural Sub-Components are discussed in detail later in this section. One of the challenges Consumers face when moving applications and data to the cloud is ensuring that the RMF4CE is applied properly and the near-real-time management and ongoing information system authorization meets the agency’s needs through a robust continuous monitoring process (see NIST SP 800-37 for more details). The responsibility for performing continuous monitoring activities is shared among Actors involved in the cloud Ecosystem. Without shared agreements and a wellstructured, cost-effective automation process that ensures that the effectiveness of the security controls can be measured in near-real-time, continuous monitoring of security controls is difficult to implement. One possible solution that can support the continuous monitoring process and ensure that the proper mechanisms are in place is the adoption of standards such as the Security Content Automation Protocol (SCAP).7 For example, operating system (OS) images used by a Provider can introduce risks to Consumers and their organizations when using pre-owned virtual machines where the OS images were uploaded with built-in Trojans. Malicious conversion of the cloud services into “bot-net-in-abox” or spam servers can wreak havoc on operations. By using standards such as SCAP, Actors can collaborate on checking security policy compliance, identifying vulnerabilities in OS images, and measuring deviations from required configuration settings. Additionally, Consumers can gain
+
+7 NIST maintains a list of SCAP-validated products at http://nvd.nist.gov/scapproducts.cfm.
+
+measurable data to map to high-level NIST SP 800-53 requirements and to gain the necessary information to make cost-effective, risk-based decisions with regards to the organizational information systems operating in a cloud Ecosystem. Annex E presents all the high-level SRA Security Components and their mappings to each of the Architectural Components and Sub-Components defined for a Consumer, next to similar mappings for a Provider, Broker, Carrier, and Auditor.
+
+4.2.1.1 SECURE BUSINESS SUPPORT The Consumer’s Secure Business Support Architectural Component includes services used to run business operations, including:
+
+• Managing business relationships with the other Actors (Provider, Broker, Carrier, and Auditor), providing points-of-contact in accordance with security best practices such as authenticating and authorizing interactions between Actors
+
+• Following up business issues and addressing cloud-related problems with the other Actors in accordance with security best practices involving secure business processes and continuity of operations
+
+• Managing service contracts, including setting up, negotiating, and closing/terminating contracts to ensure security concerns are addressed
+
+• Procuring services only after security concerns have been addressed
+
+• Managing payment and invoice management to ensure no fraudulent payments are processed and online security best practices are followed The Secure Business Support Architectural Component also includes capabilities such as identity provisioning and credential management for the organization’s employees and contractors through access control policies, business continuity plans, and various productivity tracking mechanisms for use by the Consumer. These are the services that enable the secure daily operations of a business in a cloud environment. Annex E provides the high-level SRA Security Components mapped to the Architectural Components of a Consumer. The Secure Business Support Architectural Component is coded “B” under the “Consumer” section of the table.
+
+4.2.1.2 SECURE CONFIGURATION The Consumer’s Secure Configuration Architectural Component includes any capabilities, tools, or policies that ensure the secure configuration of cloud resources and compliance with the applicable security standards, specifications, and mandates (e.g., NIST SP 800-53, NIST SP 800-37, FIPS 199) as well as requirements set forth in the SLA. Criteria for securely configuring cloud resources may also include proprietary measures that have been set forth between the Consumer and Provider. Securely managing the configuration of a Consumer’s cloud resources should address the following areas:
+
+• Rapid provisioning: automatically deploying cloud systems based on the requested service/resources/capabilities. Securely managing rapid provisioning means, for example, ensuring that the requests are from an authenticated and authorized source.
+
+• Resource changing: adjusting configuration/resource assignment for repairs, upgrades, and joining new nodes into the cloud. Securely managing resource changing means, for example, that requests for changes in resources and in any configuration of resources are received from an authenticated and authorized source.
+
+• Monitoring and reporting: discovering and monitoring virtual resources, monitoring cloud operations and events, and generating security reports. Performance reports in the context of security such as excessive use of resources compared to normal use.
+
+• Metering: providing a metering capability at some level of abstraction appropriate to the type of service (e.g., storage, processing, bandwidth, active user accounts). Securely managing metering means that Providers implement specific internal controls to ensure that storage can be encrypted, processing can be sandboxed, abnormal bandwidth usage can be reported, and user account management is in compliance with Consumer security policies.
+
+• SLA management: encompassing the SLA contract definitions (basic schema with the Quality of Service parameters), SLA monitoring, and SLA enforcement according to defined policies. In the context of secure configuration, the SLAs will need to provide ample visibility in order to ensure compliance with secure configuration management mandates as defined in NIST SP 800-53. Annex E provides the high-level SRA Security Components mapped to the Architectural Components of a Consumer. The Secure Configuration Architectural Component is coded “C” under the “Consumer” section of the table.
+
+4.2.1.3 SECURE PORTABILITY AND INTEROPERABILITY The Consumer’s Secure Portability and Interoperability Architectural Sub-Component ensures that data and applications can be moved securely to multiple cloud Ecosystems while the risk mitigation measures in place are commensurate with the data security and privacy requirements and necessary level of protection. The Security Components mapped to this Architectural Sub-Component provide increased flexibility for data and/or applications transferred to different Providers or Technical Brokers. Providers should offer Consumers a mechanism to interoperate their data and applications among multiple cloud Ecosystems through a secure and unified management interface. Requirements for secure portability and interoperability vary based on the cloud service model adopted. Providers and Brokers should keep system maintenance time and disruptions (i.e., downtime) at an acceptable minimum level defined in the SLAs. Annex E provides the high-level SRA Security Components mapped to the Architectural Components of a Consumer. The Secure Portability and Interoperability Architectural Component is coded “I” under the “Consumer” section of the table.

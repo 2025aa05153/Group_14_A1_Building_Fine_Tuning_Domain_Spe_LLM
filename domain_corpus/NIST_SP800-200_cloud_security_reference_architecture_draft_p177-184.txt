@@ -1,0 +1,913 @@
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+BOSS Security Monitoring Real Time Internetwork Defense (SCAP)
+
+C I
+
+L
+
+C I L
+
+aC aI
+
+T
+
+ITOS Service Delivery Information Technology Resiliency
+
+B
+
+I
+
+C I L
+
+P
+
+aC aI
+
+T
+
+Presentation Presentation Modality Consumer Service Platform
+
+I
+
+L
+
+B
+
+L
+
+aC
+
+Presentation
+
+Presentation Presentation Modality Enterprise Service Platform Lower Comp: B2E, B2M, B2B, B2C, P2P
+
+L
+
+I L
+
+Presentation Presentation Platform Speech Recognition (IVR)
+
+I
+
+L
+
+I
+
+Presentation Presentation Platform Handwriting (ICR)
+
+I
+
+L
+
+I
+
+Application Abstraction
+
+L
+
+I L R
+
+Information Security Monitoring NIPS Events
+
+L
+
+I L
+
+aC aI
+
+T
+
+Information Security Monitoring DLP Events
+
+I O L
+
+C
+
+L
+
+aC aI
+
+Infrastructur e Services Internal Infrastructure: Network Network Segmentation
+
+L
+
+L R P
+
+T
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+Infrastructur e Services Virtual Infrastructure: Desktop "Client" Virtualization Local
+
+C I
+
+L
+
+C I L R
+
+Infrastructur e Services Virtual Infrastructure: Desktop "Client" Virtualization Remote
+
+C I
+
+L
+
+C I L R
+
+B
+
+Infrastructur e Services
+
+Infrastructur e Services Virtual Infrastructure: Storage Virtualization Block-Based & File-Base Virtualization
+
+C I
+
+L
+
+C I L R P
+
+B
+
+Infrastructur e Services
+
+Infrastructur e Services Virtual Infrastructure: Application Virtualization Client & Server Application Streaming
+
+C I
+
+I L R P
+
+Infrastructur e Services Virtual Infrastructure: Virtual Workspaces
+
+C I
+
+L
+
+C I L
+
+Infrastructur e Services Virtual Infrastructure: Server Virtualization Virtual Machines (host based)
+
+C I
+
+L
+
+C I L R
+
+OS & TPM Virtualization
+
+C I
+
+L
+
+C I L R
+
+Virtual Memory
+
+C I
+
+L
+
+C I L R
+
+Infrastructur e Services Virtual Infrastructure: Network Network Address Space
+
+C
+
+L
+
+C I L R
+
+T
+
+VLAN
+
+C I
+
+L
+
+C I L R
+
+T
+
+VNIC
+
+C I
+
+L
+
+C I L R
+
+T
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+Infrastructur e Services Virtual Infrastructure: Database Virtualization
+
+C I
+
+C I L R
+
+Infrastructur e Services Virtual Infrastructure: Mobile Device Virtualization
+
+C I
+
+C I L R
+
+Infrastructur e Services Virtual Infrastructure: Smartcard Virtualization
+
+C I
+
+C I L R
+
+S & RM Privilege Management Infrastructure Privilege Usage Management
+
+C
+
+C I L
+
+T
+
+S & RM Infrastructure Protection Network
+
+L
+
+I L
+
+C
+
+T
+
+E S & RM
+
+S & RM
+
+S & RM Infrastructure Protection Application
+
+L
+
+C I L
+
+E S & RM
+
+S & RM Data Protection Data Lifecycle Management
+
+L
+
+B C I L
+
+P
+
+E S & RM
+
+S & RM
+
+S & RM
+
+S & RM Data Protection Data Leakage Prevention
+
+L
+
+C I L
+
+P
+
+C
+
+E S & RM
+
+S & RM
+
+S & RM
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+S & RM Cryptographic Key Management Lower comp: Synchronous keys, Asynchronous keys
+
+C
+
+L
+
+C I L
+
+B
+
+T
+
+E S & RM
+
+S & RM Cryptographic PKI
+
+C
+
+O L
+
+C I L
+
+B
+
+T
+
+E S & RM Cryptographic Data in Use (memory) Encryption
+
+L
+
+C I L
+
+T
+
+E S & RM Cryptographic Data in Transit Encryption (Transitory, Fixed)
+
+L
+
+C I L
+
+B
+
+T
+
+E S & RM Cryptographic Data at Rest Encryption (DB, File, SAN, Desktop, Mobile)
+
+L
+
+C I L
+
+aC
+
+E BOSS Data Governance Rules for Data Retention
+
+B C I
+
+L
+
+B C I L
+
+E BOSS Security Monitoring SIEM Platform
+
+C I
+
+L
+
+C I L
+
+T
+
+E BOSS Security Monitoring Anti-Phishing
+
+L
+
+B C I
+
+ITOS Service Delivery Application Performance Monitoring
+
+B
+
+L
+
+B C I L
+
+ITOS Service Support Release Management
+
+B C I
+
+C
+
+L
+
+P
+
+ITOS
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+Application Programming Interfaces Input Validation
+
+L
+
+C I L
+
+Application Security Knowledge Lifecycle Code Samples
+
+L
+
+C
+
+L
+
+Information Data Governance Information Leakage Metadata
+
+C I
+
+L
+
+C
+
+L
+
+Information Data Governance Data Segregation
+
+C I
+
+L
+
+C
+
+L
+
+Information Security Monitoring Transformation
+
+O
+
+C
+
+L
+
+Information Security Monitoring Session, Application, Computer Events
+
+L
+
+C
+
+L
+
+Information
+
+Information
+
+Information Security Monitoring Network Events
+
+L
+
+T
+
+Information Security Monitoring Host Intrusion Protection Systems (HIPS)
+
+I O L
+
+C I L
+
+Information Security Monitoring Database Events
+
+O L
+
+L
+
+E S & RM Infrastructure Protection Server
+
+L
+
+C I L
+
+P
+
+S & RM
+
+S & RM Endpoint
+
+L
+
+C I L
+
+P
+
+T
+
+E S & RM
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+S & RM Infrastructure Protection
+
+S & RM Infrastructure Protection Network
+
+L
+
+C I L
+
+P
+
+C
+
+T
+
+E S & RM Data Protection Data Lifecycle Management
+
+L
+
+B C I L
+
+P
+
+E S & RM Cryptographic Signature Services
+
+L
+
+C I L
+
+T
+
+E BOSS Compliance Contract/ Authority Maintenance
+
+B
+
+L
+
+B
+
+L
+
+P
+
+B
+
+T
+
+E BOSS Operational Risk Management Operational Risk Committee
+
+B C
+
+B
+
+L
+
+E BOSS Operational Risk Management Key Risk Indicators
+
+B
+
+B
+
+L
+
+BOSS Security Monitoring Counter Threat Management
+
+L
+
+L
+
+BOSS Security Monitoring SOC Portal
+
+C I
+
+L
+
+B C
+
+T
+
+BOSS Security Monitoring Branding Protection
+
+B
+
+L
+
+B
+
+E ITOS IT Operations DRP
+
+B
+
+I
+
+C I L
+
+P
+
+B C
+
+E ITOS IT Operations IT Governance
+
+B C I
+
+L
+
+C
+
+P
+
+B
+
+ITOS
+
+L
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+ITOS IT Operations PMO
+
+B
+
+C I
+
+P
+
+B
+
+E ITOS
+
+ITOS
+
+ITOS IT Operations Portfolio Management
+
+B C I
+
+L
+
+C
+
+P
+
+ITOS
+
+ITOS Service Delivery Service Level Management
+
+B
+
+B C I L
+
+T
+
+E ITOS
+
+ITOS
+
+ITOS
+
+ITOS
+
+ITOS
+
+ITOS Service Delivery Asset Management
+
+B C I
+
+B C
+
+ITOS
+
+ITOS Service Support Problem Management & Knowledge Management
+
+B C
+
+B C
+
+L
+
+P
+
+T
+
+ITOS
+
+Information Service Delivery Contracts
+
+B
+
+B C
+
+B
+
+Information ITOS Program Management (PMO), Strategy & Roadmap
+
+O
+
+C
+
+B
+
+Information
+
+Information
+
+Information ITOS Knowledge & Service Management
+
+O
+
+C
+
+L
+
+B
+
+Information
+
+CONSUMER
+
+PROVIDER
+
+BROKER
+
+C A R R I E R
+
+A U D I T O R
+
+B C I O L
+
+B C I L R P
+
+B C I L aC aI cA cI
+
+Information BOSS Risk Assessments
+
+O
+
+B
+
+B
+
+T
+
+Information BOSS Process Ownership
+
+B
+
+O
+
+B
+
+Information BOSS Business Strategy
+
+B
+
+O
+
+B
+
+Information Service Support Knowledge Repository
+
+C
+
+O L
+
+P
+
+B
+
+Information Risk Management Governance, Risk management, Compliance (GRC)
+
+B
+
+O L
+
+B
+
+L
+
+E Information Risk Management Disaster Recovery (DR) & Business Continuity (BC) Plans
+
+B
+
+O L
+
+B
+
+L
+
+B
+
+T
+
+Infrastructur e Services Internal Infrastructure: Patch Management Compliance Monitoring
+
+B C
+
+L
+
+C
+
+R P
+
+B
+
+T
+
+S & RM Governance Risk & Compliance IT Risk Management
+
+L
+
+P
+
+B
+
+T
+
+E S & RM InfoSec Management Risk Portfolio Management
+
+P B
+
+S & RM Privilege Management Infrastructure Authorization
+
+C
+
+O
+
+C I L
+
+C I
+
+S & RM
+
+S & RM Policies and Standards Information Security Polices
+
+O
+
+C
+
+P
+
+E

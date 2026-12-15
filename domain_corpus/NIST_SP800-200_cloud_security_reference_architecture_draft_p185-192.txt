@@ -1,0 +1,299 @@
+13 ANNEX F: ECOSYSTEM ORCHESTRATION - SECURITY INDEX SYSTEM
+
+13.1 USE CASE SUMMARY
+
+Services Covered:
+
+• Broker cloud secure service provisioning
+
+• Broker cloud secure service status and metrics
+
+• Broker cloud secure service control and management
+
+• Identity management between Broker and Provider
+
+• Continuous monitoring status between Broker and Provider
+
+• Broker-based identity and credential management integration
+
+• Broker-based secure service orchestration
+
+• Broker-based integrated secure service status and metrics
+
+• Broker cloud secure service control and management
+
+• Broker cloud secure service arbitrage
+
+• Broker-based technical integration with Providers returned in aggregation (minimum requirement)
+
+• Broker-based business integration with Providers for secure account creation and credential acquisition (advanced capability)
+
+• Broker-based arbitrage models capable of approximating Consumer requirements to a degree that automated secure provisioning is acceptable (advanced capability)
+
+• Broker-based ability to perform full or human-assisted workload transition from Provider to Provider (advanced capability) Featured Deployment and Service Models:
+
+• All deployment models
+
+• All service models
+
+Actors:
+
+• Consumer
+
+• A marketplace or ecosystem of at least two and typically many Providers
+
+• Broker Systems:
+
+• Broker secure provisioning system
+
+• Broker continuous monitoring system
+
+• Broker identity management
+
+• Broker APIs to each Provider
+
+• Provider identity management, provisioning and monitoring systems, secure access by Broker
+
+• Broker identity management system with Consumerfacing integration capabilities
+
+• Broker secure orchestration system with cross-Provider secure orchestration capabilities
+
+• Broker-based continuous monitoring offering an integrated view across multiple Providers
+
+• Broker-based secure reporting offering an integrated view across multiple Providers
+
+• Broker model for gathering Consumer business, technical, and policy/security parameters
+
+• Broker model for rating and ranking Provider capabilities in a consistent and meaningful manner
+
+• Broker system to deliver rankings to Consumers
+
+• Business transaction systems between Broker and Providers
+
+• Automated service selection systems between Broker and Consumers Notable Services: Broker to Provider secure business interfaces Combined cloud secure service business and technical brokerage Advanced arbitrage and decision support systems Cross-Provider services for automated or semi-automated workload migration
+
+Dependencies:
+
+• Secure provisioning, continuous monitoring, and management capabilities for all Providers are limited by the Broker capabilities and interface
+
+• Secure provisioning, continuous monitoring, and management capabilities for a given Provider are limited by the underlying Provider API and capabilities
+
+• Broker-side services implementing cited enhancements
+
+• Consumer identity management systems capable of integrating with the Broker-based identity management capability
+
+• Consumer technical staff capabilities to specify orchestration using Broker tools
+
+• Means to harvest Provider secure capabilities, secure policies, and costs in a consistent manner
+
+• Provider and Broker automated secure business interfaces
+
+• Standards sufficient to support workload migration across Providers
+
+• Advanced decision or decision support systems to drive technical brokerage from arbitrage
+
+Assumptions:
+
+• Consumer has a primary financial and secure service relationship with each Provider. Broker role manages but does not own the relationship with the Provider in this use case.
+
+• Consumer has accepted risks of Broker-based secure access to Providers
+
+• Broker may be in cloud, virtual, or traditional environment. Broker refers to its role, not its mode of implementation
+
+• Consumer has an identity and credentials management (ICAM) system in place which is capable of integrating with Broker ICAM
+
+• Consumer has accepted risks of ICAM integration
+
+• Consumer has technical capability to carry out ICAM integration with Broker
+
+• Broker has secure access to public and/or private Provider secure capabilities, secure policies, and costs
+
+• Broker has no operational relationship with Providers in the scope of this use case. Such relationships may exist outside the scope of this case.
+
+• Broker has developed a conceptual model and technical implementation to meaningfully gather and apply rankings to harvested Provider information
+
+• Consumer has a primary financial and secure service relationship with the Broker but does not necessarily have a business relationship with any particular Provider at any point in time. Consumer to Provider business relationships fall outside the scope of this use case.
+
+• Provider and Broker automated secure business interfaces
+
+• Standards sufficient to support workload migration across Providers
+
+• Advanced decision or decision support systems to drive technical brokerage from arbitrage
+
+13.2 SECURITY INDEX SYSTEM
+
+Security Index
+
+C I A Ag BOSS Compliance Intellectual Property Protection
+
+AC 2.00 2.00 2.00 6.00 BOSS Data Governance Handling/ Labeling/ Security Policy
+
+AC
+
+3.00 2.00 1.00 6.00 BOSS Data Governance Clear Desk Policy
+
+AC
+
+1.00 0.00 1.00 2.00 BOSS Data Governance Rules for Information Leakage Prevention
+
+AC
+
+2.00 3.00 2.00 7.00 BOSS Human Resource Security Employee Awareness
+
+AT
+
+2.00 3.00 2.00 7.00 BOSS Security Monitoring Services Market Threat Intelligence
+
+AT
+
+1.00 1.00 1.00 3.00 BOSS Security Monitoring Services Knowledge Base
+
+AT
+
+1.00 2.00 2.00 5.00 BOSS Compliance Audit Planning
+
+AU
+
+2.00 2.00 2.00 6.00 BOSS Compliance Internal Audits
+
+AU
+
+2.00 2.00 2.00 6.00 BOSS Security Monitoring Services Event Mining
+
+AU
+
+2.00 2.00 2.00 6.00 BOSS Security Monitoring Services Event Correlation
+
+AU
+
+2.00 3.00 2.00 7.00 BOSS Security Monitoring Services Email Journaling
+
+AU 2.00 3.00 2.00 7.00 BOSS Security Monitoring Services User Behaviors and Profile Patterns
+
+AU
+
+3.00 2.00 2.00 7.00 BOSS Legal Services E-Discovery
+
+AU
+
+1.00 2.00 2.00 5.00 BOSS Legal Services Incident Response Legal Preparation
+
+AU
+
+1.00 3.00 1.00 5.00 BOSS Internal Investigations Forensic Analysis
+
+AU
+
+1.00 1.00 1.00 3.00 BOSS Internal Investigations e-Mail Journaling
+
+AU
+
+2.00 3.00 2.00 7.00 BOSS Compliance Independent Audits
+
+CA
+
+1.00 2.00 2.00 5.00 BOSS Compliance Third Party Audits
+
+CA
+
+1.00 2.00 2.00 5.00 BOSS Operational Risk Management Business Impact Analysis
+
+CP
+
+0.00 2.00 4.00 6.00 BOSS Operational Risk Management Business Continuity
+
+CP
+
+0.00 1.00 2.00 3.00
+
+BOSS Operational Risk Management Crisis Management
+
+IR
+
+1.00 2.00 1.00 4.00 BOSS Operational Risk Management Risk Management Framework
+
+IR 1.00 2.00 2.00 5.00 BOSS Operational Risk Management Independent Risk Management
+
+IR
+
+1.00 2.00 2.00 5.00 BOSS Security Monitoring Services Database Monitoring
+
+IR
+
+2.00 3.00 3.00 8.00 BOSS Security Monitoring Services Application Monitoring
+
+IR 2.00 3.00 3.00 8.00 BOSS Security Monitoring Services Endpoint Monitoring
+
+IR
+
+2.00 3.00 3.00 8.00 BOSS Security Monitoring Services Cloud Monitoring
+
+IR 2.00 3.00 3.00 8.00 BOSS Data Governance Secure Disposal of Data
+
+MP
+
+3.00 3.00 3.00 9.00 BOSS Human Resource Security Employee Termination
+
+PS
+
+2.00 3.00 2.00 7.00 BOSS Human Resource Security Employment Agreements
+
+PS
+
+2.00 2.00 2.00 6.00 BOSS Human Resource Security Background Screening
+
+PS
+
+2.00 2.00 2.00 6.00 BOSS Human Resource Security Job Descriptions
+
+PS
+
+1.00 1.00 1.00 3.00 BOSS Human Resource Security Roles and Responsibilities
+
+PS
+
+1.00 1.00 1.00 3.00 BOSS Human Resource Security Employee Code of Conduct
+
+PS
+
+2.00 2.00 2.00 6.00 BOSS Compliance Information Systems Regulatory Mapping
+
+RA 1.00 1.00 1.00 3.00 BOSS Data Governance Data Ownership - Personnel Responsibilities/ Stewardship
+
+RA
+
+3.00 3.00 3.00 9.00 BOSS Data Governance Data Classification
+
+RA 3.00 1.00 1.00 5.00 BOSS Security Monitoring Services Managed (Outsourced) Security
+
+SA
+
+1.00 1.00 1.00 3.00 BOSS Legal Services Contracts
+
+SA
+
+3.00 3.00 3.00 9.00 BOSS Security Monitoring Services Honey Pot
+
+SC
+
+2.00 1.00 2.00 5.00 BOSS Security Monitoring Services Real Time Internetwork Defense (SCAP)
+
+SC
+
+3.00 3.00 3.00 9.00 BOSS Data Governance Rules for Data Retention
+
+SI
+
+1.00 2.00 3.00 6.00 BOSS Security Monitoring Services SIEM Platform
+
+SI
+
+3.00 3.00 3.00 9.00 BOSS Security Monitoring Services Anti-Phishing
+
+SI
+
+2.00 2.00 2.00 6.00 BOSS Compliance Contract/Authority Maintenance
+
+PM
+
+2.00 2.00 2.00 6.00

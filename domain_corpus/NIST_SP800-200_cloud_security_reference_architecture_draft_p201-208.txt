@@ -1,0 +1,333 @@
+Infrastructu re Services Internal Infrastructure: Availability Services
+
+CP
+
+0.00 0.00 3.00 3.00 Infrastructu re Services Internal Infrastructure: Patch Management Service Discovery
+
+MA 1.00 1.00 1.00 3.00 Infrastructu re Services Internal Infrastructure: Equipment Maintenance
+
+MA
+
+0.00 0.00 0.00 0.00 Infrastructu re Services Internal Infrastructure: Storage Services
+
+MP
+
+0.00 0.00 2.00 2.00 Infrastructu re Services Virtual Infrastructure: Storage Virtualization Block-Based Virtualization Storage Device-Based MP
+
+0.00 2.00 3.00 5.00 Infrastructu re Services Internal Infrastructure: Facility Security Controlled Physical Access Barriers PE
+
+1.00 1.00 3.00 5.00 Infrastructu re Services Internal Infrastructure: Facility Security Controlled Physical Access Security Patrols PE
+
+1.00 1.00 3.00 5.00 Infrastructu re Services Internal Infrastructure: Facility Security Controlled Physical Access Electronic Surveillance PE
+
+1.00 1.00 3.00 5.00 Infrastructu re Services Internal Infrastructure: Facility Security Controlled Physical Access Physical Authentication PE
+
+1.00 1.00 3.00 5.00 Infrastructu re Services Internal Infrastructure: Facility Security Asset Handling Data PE
+
+1.00 2.00 3.00 6.00 Infrastructu re Services Internal Infrastructure: Facility Security Asset Handling Storage PE
+
+1.00 2.00 3.00 6.00 Infrastructu re Services Internal Infrastructure: Facility Security Asset Handling Hardware PE
+
+1.00 2.00 3.00 6.00 Infrastructu re Services Internal Infrastructure: Facility Security Environmental Risk Management Physical Security PE
+
+1.00 1.00 3.00 5.00 Infrastructu re Services Internal Infrastructure: Facility Security Environmental Risk Management Equipment Location PE 1.00 1.00 3.00 5.00 Infrastructu re Services Internal Infrastructure: Facility Security Environmental Risk Management Power Redundancy PE
+
+1.00 1.00 3.00 5.00 Infrastructu re Services Internal Infrastructure: Network Services Network Segmentation
+
+SC
+
+1.00 2.00 3.00 6.00 Infrastructu re Services Virtual Infrastructure: Desktop "Client" Virtualization Local
+
+SC
+
+0.00 0.00 2.00 2.00 Infrastructu re Services Virtual Infrastructure: Desktop "Client" Virtualization Remote Session-Based SC
+
+0.00 0.00 2.00 2.00
+
+Infrastructu re Services Virtual Infrastructure: Desktop "Client" Virtualization Remote VM-Based (VDI) SC
+
+0.00 0.00 2.00 2.00 Infrastructu re Services Virtual Infrastructure: Storage Virtualization Block-Based Virtualization Host-Based SC 0.00 0.00 2.00 2.00 Infrastructu re Services Virtual Infrastructure: Storage Virtualization File-Based Virtualization
+
+SC
+
+0.00 1.00 3.00 4.00 Infrastructu re Services Virtual Infrastructure: Application Virtualization Client Application Streaming
+
+SC
+
+1.00 1.00 3.00 5.00 Infrastructu re Services Virtual Infrastructure: Application Virtualization Server Application Streaming
+
+SC
+
+1.00 1.00 3.00 5.00 Infrastructu re Services Virtual Infrastructure: Virtual Workspaces
+
+SC
+
+0.00 0.00 0.00 0.00 Infrastructu re Services Virtual Infrastructure: Server Virtualization Virtual Machines (host based) Full SC
+
+0.00 0.00 2.00 2.00 Infrastructu re Services Virtual Infrastructure: Server Virtualization Virtual Machines (host based) Paravirtualization SC
+
+0.00 0.00 2.00 2.00 Infrastructu re Services Virtual Infrastructure: Server Virtualization Virtual Machines (host based) Hardware-Assisted SC
+
+0.00 0.00 2.00 2.00 Infrastructu re Services Virtual Infrastructure: Server Virtualization OS Virtualization
+
+SC
+
+0.00 0.00 2.00 2.00 Infrastructu re Services Virtual Infrastructure: Server Virtualization TPM Virtualization
+
+SC
+
+0.00 0.00 2.00 2.00 Infrastructu re Services Virtual Infrastructure: Server Virtualization Virtual Memory
+
+SC
+
+0.00 0.00 2.00 2.00 Infrastructu re Services Virtual Infrastructure: Network Network Address Space IPv4 SC
+
+0.00 0.00 2.00 2.00 Infrastructu re Services Virtual Infrastructure: Network Network Address Space IPv6 SC 0.00 0.00 2.00 2.00 Infrastructu re Services Virtual Infrastructure: Network VLAN
+
+SC
+
+0.00 1.00 3.00 4.00 Infrastructu re Services Virtual Infrastructure: Network VNIC
+
+SC
+
+0.00 1.00 3.00 4.00 Infrastructu re Services Virtual Infrastructure: Database Virtualization
+
+SC
+
+0.00 0.00 2.00 2.00 Infrastructu re Services Virtual Infrastructure: Mobile Device Virtualization
+
+SC
+
+0.00 0.00 2.00 2.00
+
+Infrastructu re Services Virtual Infrastructure: Smartcard Virtualization
+
+SC
+
+0.00 0.00 2.00 2.00 Infrastructu re Services Internal Infrastructure: Patch Management Compliance Monitoring
+
+PM 1.00 2.00 1.00 4.00 S & RM Privilege Management Infrastructure Privilege Usage Management Privilege Usage Gateway AC
+
+3.00 3.00 3.00 9.00 S & RM S & RM Infrastructure Protection Infrastructure Protection Server White Listing AC
+
+3.00 1.00 2.00 6.00 Server Host Firewall AC 3.00 2.00 3.00 8.00 S & RM Infrastructure Protection Endpoint Host Firewall AC
+
+3.00 2.00 3.00 8.00 S & RM S & RM S & RM S & RM S & RM S & RM Infrastructure Protection Infrastructure Protection Infrastructure Protection Infrastructure Protection Infrastructure Protection Infrastructure Protection Endpoint Endpoint Network Content Filtering AC
+
+3.00 1.00 2.00 6.00 Whitelisting AC 3.00 2.00 3.00 8.00 Content Filtering AC
+
+3.00 1.00 2.00 6.00 Network Firewall AC
+
+3.00 3.00 4.00 10.00 Network Blacklisting Filtering AC
+
+3.00 1.00 2.00 6.00 Application Application Firewall AC
+
+3.00 3.00 4.00 10.00 S & RM S & RM S & RM S & RM Infrastructure Protection Infrastructure Protection Data Protection Data Protection Application Application Secure Collaboration AC
+
+3.00 2.00 3.00 8.00 Real-Time Filtering AC
+
+3.00 2.00 3.00 8.00 Data Lifecycle Management Metadata Control AC
+
+3.00 1.00 1.00 5.00 Data Lifecycle Management Data Seeding AC
+
+2.00 0.00 1.00 3.00 S & RM Data Protection Intellectual Property Prevention Digital Rights Management AC
+
+3.00 1.00 2.00 6.00 S & RM Policies and Standards Role Based Awareness
+
+AC
+
+2.00 2.00 2.00 6.00 S & RM Governance Risk & Compliance Technical Awareness and Training
+
+AT
+
+2.00 2.00 2.00 6.00 S & RM Governance Risk & Compliance Compliance Management
+
+AU
+
+1.00 2.00 1.00 4.00
+
+S & RM Governance Risk & Compliance Audit Management
+
+AU
+
+1.00 1.00 1.00 3.00 S & RM Threat and Vulnerability Management Compliance Testing Databases AU 3.00 3.00 3.00 9.00 S & RM Threat and Vulnerability Management Compliance Testing Servers AU
+
+3.00 3.00 3.00 9.00 S & RM Policies and Standards Best Practices & Regulatory correlation
+
+CA
+
+2.00 2.00 2.00 6.00 S & RM InfoSec Management Capability Mapping
+
+C M
+
+0.00 2.00 3.00 5.00 S & RM Infrastructure Protection Endpoint Inventory Control C M
+
+1.00 2.00 1.00 4.00 S & RM Data Protection Intellectual Property Prevention Intellectual Property C M
+
+1.00 2.00 1.00 4.00 S & RM Policies and Standards Operational Security Baselines
+
+C M
+
+1.00 2.00 2.00 5.00 S & RM Policies and Standards Job Aid Guidelines
+
+C M
+
+1.00 2.00 1.00 4.00 S & RM Privilege Management Infrastructure Identity Management Domain Unique Identifier IA
+
+3.00 4.00 3.00 10.00 S & RM Privilege Management Infrastructure Identity Management Federated IDM IA
+
+3.00 4.00 3.00 10.00 S & RM Privilege Management Infrastructure Identity Management Identity Provisioning IA
+
+3.00 4.00 3.00 10.00 S & RM Privilege Management Infrastructure Identity Management Attribute Provisioning IA
+
+3.00 3.00 3.00 9.00 S & RM Privilege Management Infrastructure Authorization Services Policy Enforcement IA 2.00 3.00 2.00 7.00 S & RM Privilege Management Infrastructure Authorization Services Policy definition IA
+
+2.00 3.00 2.00 7.00 S & RM Privilege Management Infrastructure Authorization Services Principal Data Mgmt IA
+
+2.00 3.00 2.00 7.00 S & RM Privilege Management Infrastructure Authorization Services XACML IA
+
+2.00 2.00 2.00 6.00 S & RM Privilege Management Infrastructure Authorization Services Role Management IA
+
+2.00 3.00 2.00 7.00
+
+S & RM Privilege Management Infrastructure Authorization Services Obligation IA
+
+2.00 2.00 2.00 6.00 S & RM Privilege Management Infrastructure Authorization Services Out of the Box (OTB) Auth IA 3.00 4.00 3.00 10.00 S & RM Privilege Management Infrastructure Authentication Services SAML Token IA
+
+3.00 3.00 3.00 9.00 S & RM Privilege Management Infrastructure Authentication Services Risk-Based Auth IA
+
+3.00 3.00 3.00 9.00 S & RM Privilege Management Infrastructure Authentication Services Multifactor IA
+
+3.00 3.00 3.00 9.00 S & RM Privilege Management Infrastructure Authentication Services OTP IA
+
+3.00 3.00 3.00 9.00 S & RM Privilege Management Infrastructure Authentication Services Smart Card IA
+
+3.00 3.00 3.00 9.00 S & RM Privilege Management Infrastructure Authentication Services Password Management IA
+
+3.00 3.00 3.00 9.00 S & RM Privilege Management Infrastructure Authentication Services Biometrics IA
+
+3.00 3.00 3.00 9.00 S & RM Privilege Management Infrastructure Authentication Services Network Authentication IA
+
+3.00 3.00 3.00 9.00 S & RM Privilege Management Infrastructure Authentication Services Single Sign On IA
+
+3.00 3.00 3.00 9.00 S & RM Privilege Management Infrastructure Authentication Services WS-Security IA
+
+3.00 3.00 3.00 9.00 S & RM Privilege Management Infrastructure Authentication Services Middleware Auth IA
+
+3.00 3.00 3.00 9.00 S & RM Privilege Management Infrastructure Authentication Services Identity Verification IA 3.00 3.00 3.00 9.00 S & RM Privilege Management Infrastructure Authentication Services Out-of-The-Box (OTB) Auth IA
+
+2.00 2.00 2.00 6.00 S & RM Privilege Management Infrastructure Privilege Usage Management Keystroke/Session Logging IA
+
+3.00 2.00 3.00 8.00 S & RM Privilege Management Infrastructure Privilege Usage Management Password Vaulting IA
+
+4.00 3.00 3.00 10.00 S & RM Threat and Vulnerability Management Compliance Testing Network Authentication IA
+
+2.00 3.00 2.00 7.00
+
+S & RM Infrastructure Protection Endpoint Forensic Tools IR
+
+2.00 2.00 2.00 6.00 S & RM Infrastructure Protection Endpoint Media Lockdown MP 1.00 2.00 3.00 6.00 S & RM InfoSec Management Residual Risk Management
+
+PL
+
+2.00 2.00 2.00 6.00 S & RM Governance Risk & Compliance Policy Management Exceptions RA
+
+1.00 2.00 1.00 4.00 S & RM Governance Risk & Compliance Policy Management Self-Assessment RA 1.00 2.00 1.00 4.00 S & RM InfoSec Management Risk Dashboard
+
+RA
+
+1.00 1.00 1.00 3.00 S & RM Threat and Vulnerability Management Vulnerability Management Application RA
+
+3.00 3.00 3.00 9.00 S & RM Threat and Vulnerability Management Vulnerability Management Infrastructure RA
+
+3.00 3.00 3.00 9.00 S & RM Threat and Vulnerability Management Vulnerability Management DB RA
+
+3.00 3.00 3.00 9.00 S & RM Threat and Vulnerability Management Penetration Testing Infernal RA
+
+2.00 2.00 2.00 6.00 S & RM Threat and Vulnerability Management Penetration Testing External RA
+
+3.00 3.00 3.00 9.00 S & RM Threat and Vulnerability Management Threat Management Source Code Scanning RA 2.00 2.00 2.00 6.00 S & RM Threat and Vulnerability Management Threat Management Risk Taxonomy RA
+
+2.00 2.00 2.00 6.00 S & RM Policies and Standards Data/ Asset Classification
+
+RA 1.00 2.00 2.00 5.00 S & RM Governance Risk & Compliance Vendor Management
+
+SA
+
+1.00 2.00 1.00 4.00 S & RM Data Protection Data Lifecycle Management Lifecycle management SA
+
+1.00 3.00 1.00 5.00 S & RM Policies and Standards Technical Security Standards
+
+SA
+
+1.00 1.00 1.00 3.00 S & RM Privilege Management Infrastructure Privilege Usage Management Resource Protection SC
+
+4.00 3.00 3.00 10.00 S & RM Infrastructure Protection Network Deep Packet Inspection (DPI) SC
+
+1.00 3.00 2.00 6.00 S & RM Infrastructure Protection Network Wireless Protection SC
+
+1.00 2.00 3.00 6.00
+
+S & RM Infrastructure Protection Network Link Layer Network Security SC
+
+1.00 2.00 3.00 6.00 S & RM Infrastructure Protection Application XML Appliance SC 1.00 1.00 2.00 4.00 S & RM Infrastructure Protection Application Secure Messaging SC
+
+4.00 3.00 3.00 10.00 S & RM Data Protection Data Lifecycle Management Data Deidentification SC
+
+4.00 1.00 3.00 8.00 S & RM Data Protection Data Lifecycle Management Data Masking SC 4.00 1.00 3.00 8.00 S & RM Data Protection Data Lifecycle Management Data Tagging SC
+
+4.00 1.00 3.00 8.00 S & RM Data Protection Data Lifecycle Management Data Obscuring SC 4.00 1.00 3.00 8.00 S & RM Data Protection Data Leakage Prevention Data Discovery SC
+
+3.00 3.00 3.00 9.00 S & RM Data Protection Data Leakage Prevention Network (Data in Transit) SC
+
+3.00 1.00 2.00 6.00 S & RM Data Protection Data Leakage Prevention Endpoint (Data in Use) SC
+
+3.00 1.00 2.00 6.00 S & RM Data Protection Data Leakage Prevention Server (Data at Rest) SC
+
+3.00 1.00 2.00 6.00 S & RM Cryptographic Services Key Management Symmetric Keys SC 2.00 3.00 2.00 7.00 S & RM Cryptographic Services Key Management Asymmetric Keys SC
+
+2.00 3.00 2.00 7.00 S & RM Cryptographic Services PKI
+
+SC
+
+3.00 3.00 3.00 9.00 S & RM Cryptographic Services Data in Use (memory) Encryption
+
+SC
+
+3.00 3.00 3.00 9.00 S & RM Cryptographic Services Data in Transit Encryption (Transitory, Fixed)
+
+SC
+
+3.00 3.00 3.00 9.00 S & RM Cryptographic Services Data at Rest Encryption (DB, File, SAN, Desktop, Mobile)
+
+SC
+
+3.00 3.00 3.00 9.00 S & RM Infrastructure Protection Server Anti-virus SI
+
+3.00 3.00 3.00 9.00 S & RM Infrastructure Protection Server HIPS/HIDS (Intrusion Protection /Detection) SI
+
+3.00 3.00 3.00 9.00 S & RM Infrastructure Protection Endpoint Anti-Virus, Anti-Spam, Anti-Malware SI
+
+3.00 3.00 3.00 9.00 S & RM Infrastructure Protection Endpoint HIPS/HIDS (Intrusion Protection /Detection) SI
+
+3.00 3.00 3.00 9.00 S & RM Infrastructure Protection Endpoint Hardware Based trusted Assets SI
+
+2.00 2.00 1.00 5.00
+
+S & RM Infrastructure Protection Network NIPS/NIDS SI
+
+1.00 3.00 1.00 5.00 S & RM Data Protection Data Lifecycle Management eSignature SI
+
+3.00 3.00 3.00 9.00 S & RM Cryptographic Services Signature Services
+
+SI
+
+3.00 4.00 3.00 10.00 S & RM Governance Risk & Compliance IT Risk Management
+
+PM 1.00 2.00 1.00 4.00 S & RM InfoSec Management Risk Portfolio Management
+
+PM
+
+1.00 2.00 1.00 4.00 S & RM Privilege Management Infrastructure Authorization Services Policy Management PM
+
+3.00 3.00 3.00 9.00

@@ -1,0 +1,469 @@
+BOSS Operational Risk Management Operational Risk Committee
+
+PM
+
+1.00 2.00 1.00 4.00 BOSS Operational Risk Management Key Risk Indicators
+
+PM 1.00 2.00 1.00 4.00 BOSS Security Monitoring Services Counter Threat Management
+
+PM
+
+1.00 1.00 1.00 3.00 BOSS Security Monitoring Services SOC Portal
+
+PM
+
+1.00 1.00 1.00 3.00 BOSS Security Monitoring Services Branding Protection
+
+PM
+
+2.00 3.00 3.00 8.00 ITOS IT Operations Resource Management Segregation of duties AC
+
+1.00 1.00 2.00 4.00 ITOS IT Operations Resource Management Contractors AC
+
+1.00 1.00 2.00 4.00 ITOS Service Delivery IT Resiliency Resiliency Analysis AU
+
+1.00 0.00 2.00 3.00 ITOS Service Delivery IT Resiliency Capacity Planning AU
+
+1.00 2.00 3.00 6.00 ITOS Service Support Configuration Management Automated Asset Discovery AU
+
+2.00 1.00 1.00 4.00 ITOS Service Support Problem Management Event Classification AU
+
+1.00 2.00 2.00 5.00 ITOS Service Support Problem Management Root Cause Analysis AU
+
+2.00 2.00 1.00 5.00 ITOS IT Operations Portfolio Management Maturity Model C M
+
+1.00 1.00 2.00 4.00 ITOS Service Delivery Asset Management Change Back C M
+
+1.00 1.00 1.00 3.00 ITOS ITOS Service Support Service Support Configuration Management Configuration Management Software Management C M
+
+1.00 1.00 2.00 4.00 Configuration Management C M
+
+2.00 3.00 3.00 8.00 ITOS Service Support Configuration Management Physical Inventory C M
+
+1.00 1.00 2.00 4.00 ITOS Service Support Knowledge Management Benchmarking C M
+
+1.00 2.00 1.00 4.00 ITOS Service Support Knowledge Management Security Job Aids C M
+
+1.00 2.00 1.00 4.00 ITOS Service Support Knowledge Management Security FAQ C M
+
+1.00 2.00 1.00 4.00 ITOS Service Support Change Management Service Provisioning C M
+
+1.00 2.00 1.00 4.00
+
+ITOS Service Support Change Management Approval Workflow C M
+
+1.00 2.00 1.00 4.00 ITOS Service Support Change Management Change Review Board C M
+
+1.00 2.00 2.00 5.00 ITOS Service Support Change Management Planned Changes C M
+
+1.00 1.00 2.00 4.00 ITOS Service Support Release Management Version Control C M
+
+1.00 3.00 2.00 6.00 ITOS Service Support Release Management Source Code Management C M
+
+1.00 3.00 4.00 8.00 ITOS IT Operations DRP Plan Management CP
+
+0.00 2.00 3.00 5.00 ITOS Service Support Configuration Management Capacity Planning CP 0.00 2.00 3.00 5.00 ITOS Service Support Incident Management Security Incident Response IR
+
+2.00 3.00 3.00 8.00 ITOS Service Support Incident Management Automated Ticketing IR
+
+2.00 2.00 2.00 6.00 ITOS Service Support Incident Management Ticketing IR
+
+2.00 2.00 2.00 6.00 ITOS Service Support Incident Management Cross-Cloud Security Incident Response IR
+
+2.00 3.00 3.00 8.00 ITOS Service Support Problem Management Trend Analysis IR
+
+1.00 2.00 2.00 5.00 ITOS Service Support Problem Management Orphan Incident Management IR
+
+1.00 2.00 2.00 5.00 ITOS Service Support Knowledge Management Trend Analysis IR
+
+1.00 1.00 1.00 3.00 ITOS Service Support Change Management Emergency Changes MA 2.00 2.00 3.00 7.00 ITOS Service Support Release Management Scheduling MA
+
+2.00 2.00 3.00 7.00 ITOS Service Delivery Asset Management Service Costing (Internal) SA 1.00 1.00 1.00 3.00 ITOS Service Support Incident Management Self-Service SA
+
+3.00 2.00 3.00 8.00 ITOS Service Delivery IT Resiliency Availability Management SC
+
+2.00 2.00 3.00 7.00 ITOS Service Delivery Application Performance Monitoring
+
+SI
+
+2.00 2.00 1.00 5.00 ITOS Service Support Release Management Testing SI
+
+1.00 2.00 3.00 6.00 ITOS Service Support Release Management Build SI
+
+1.00 2.00 3.00 6.00 ITOS IT Operations DRP Test Management PM
+
+1.00 3.00 1.00 5.00
+
+ITOS IT Operations IT Governance Architecture Governance PM
+
+1.00 2.00 1.00 4.00 ITOS IT Operations IT Governance Standards and Guidelines PM
+
+1.00 2.00 1.00 4.00 ITOS IT Operations PMO Program Mgmt PM
+
+1.00 1.00 1.00 3.00 ITOS IT Operations PMO Project Mgmt PM
+
+1.00 1.00 1.00 3.00 ITOS IT Operations PMO Remediation PM
+
+1.00 2.00 1.00 4.00 ITOS IT Operations Portfolio Management Roadmap PM
+
+1.00 1.00 1.00 3.00 ITOS IT Operations Portfolio Management Strategy Alignment PM
+
+1.00 1.00 1.00 3.00 ITOS Service Delivery Service Level Management Objectives PM
+
+2.00 2.00 2.00 6.00 ITOS Service Delivery Service Level Management OLAs PM
+
+2.00 2.00 2.00 6.00 ITOS Service Delivery Service Level Management Internal SLAs PM 2.00 2.00 2.00 6.00 ITOS Service Delivery Service Level Management External SLAs PM
+
+2.00 2.00 2.00 6.00 ITOS Service Delivery Service Level Management Vendor Management PM
+
+2.00 2.00 2.00 6.00 ITOS Service Delivery Service Level Management Service Dashboard PM
+
+1.00 1.00 1.00 3.00 ITOS Service Delivery Asset Management Operational Budgeting PM
+
+1.00 1.00 1.00 3.00 ITOS Service Delivery Asset Management Investment Budgeting PM
+
+1.00 1.00 1.00 3.00 ITOS Service Support Problem Management Problem Resolutions PM
+
+1.00 2.00 1.00 4.00 ITOS Service Support Knowledge Management Best Practices PM
+
+1.00 2.00 1.00 4.00 Presentatio n Services Presentation Modality Consumer Service Platform Social Media AC
+
+1.00 1.00 1.00 3.00 Presentatio n Services Presentation Modality Consumer Service Platform Collaboration AC
+
+1.00 1.00 1.00 3.00 Presentatio n Services Presentation Modality Consumer Service Platform E-Mail AC 1.00 1.00 1.00 3.00 Presentatio n Services Presentation Modality Enterprise Service Platform B2M AC
+
+1.00 1.00 1.00 3.00 Presentatio n Services Presentation Modality Enterprise Service Platform B2B AC
+
+1.00 1.00 1.00 3.00 Presentatio n Services Presentation Modality Enterprise Service Platform B2C AC
+
+1.00 1.00 1.00 3.00 Presentatio n Services Presentation Modality Enterprise Service Platform P2P AC
+
+1.00 1.00 1.00 3.00
+
+Presentatio n Services Presentation Platform Endpoints Mobile Devices AC
+
+3.00 1.00 3.00 7.00 Presentatio n Services Presentation Platform Endpoints Fixed Devices AC 3.00 1.00 3.00 7.00 Presentatio n Services Presentation Platform Endpoints Desktops AC
+
+3.00 1.00 3.00 7.00 Presentatio n Services Presentation Platform Endpoints Portable Devices AC
+
+3.00 1.00 3.00 7.00 Presentatio n Services Presentation Platform Endpoints Medical Devices AC
+
+3.00 1.00 3.00 7.00 Presentatio n Services Presentation Platform Endpoints Smart Appliances AC
+
+3.00 3.00 3.00 9.00 Presentatio n Services Presentation Modality Consumer Service Platform Search SC
+
+1.00 1.00 2.00 4.00 Presentatio n Services Presentation Modality Consumer Service Platform e-Readers SC
+
+1.00 1.00 2.00 4.00 Presentatio n Services Presentation Modality Enterprise Service Platform B2E SC
+
+1.00 1.00 2.00 4.00 Presentatio n Services Presentation Platform Speech Recognition (IVR)
+
+SC
+
+1.00 2.00 2.00 5.00 Presentatio n Services Presentation Platform Handwriting (ICR)
+
+SC
+
+1.00 2.00 2.00 5.00 Application Security Knowledge Lifecycle Attack Patterns
+
+C M
+
+2.00 2.00 2.00 6.00 Application Connectivity & Delivery
+
+C M
+
+1.00 2.00 4.00 7.00 Application Security Knowledge Lifecycle Security Design Patterns
+
+SA 2.00 2.00 2.00 6.00 Application Security Knowledge Lifecycle Security Application Framework
+
+- ACEGI
+
+SA
+
+3.00 3.00 3.00 9.00 Application Development Processes Self Service Security Code Review SA
+
+3.00 3.00 3.00 9.00 Application Development Processes Self Service Application Vulnerability Scanning SA
+
+3.00 3.00 3.00 9.00 Application Development Processes Self Service Stress Volume Testing SA
+
+2.00 2.00 3.00 7.00
+
+Application Development Processes Software Quality Assurance
+
+SA
+
+2.00 3.00 2.00 7.00 Application Integration Middleware
+
+SA 1.00 2.00 1.00 4.00 Application Abstraction
+
+SC
+
+0.00 0.00 2.00 2.00 Application Programming Interfaces Input Validation
+
+SI
+
+4.00 4.00 4.00 12.00 Application Security Knowledge Lifecycle Code Samples
+
+SI
+
+2.00 2.00 2.00 6.00 Information BOSS Audit Findings
+
+AU
+
+2.00 2.00 2.00 6.00 Information Security Monitoring eDiscovery Events
+
+AU
+
+1.00 2.00 1.00 4.00 Information Reporting Services Dashboard
+
+CA
+
+1.00 1.00 1.00 3.00 Information Reporting Services Data Mining
+
+CA
+
+1.00 1.00 1.00 3.00 Information Reporting Services Reporting Tools
+
+CA
+
+1.00 2.00 2.00 5.00 Information Reporting Services Business Intelligence
+
+CA
+
+1.00 1.00 1.00 3.00 Information ITOS Problem Management
+
+CA
+
+2.00 2.00 2.00 6.00 Information Service Delivery Service Catalog
+
+C M
+
+0.00 1.00 0.00 1.00 Information Service Delivery SLAs
+
+C M 1.00 2.00 1.00 4.00 Information ITOS CMDB
+
+C M
+
+3.00 4.00 4.00 11.00 Information ITOS Change Management
+
+C M
+
+2.00 3.00 3.00 8.00 Information Service Support Configuration Rules (Metadata)
+
+C M
+
+2.00 2.00 2.00 6.00 Information Service Support Configuration Management Database (CMDB)
+
+C M
+
+2.00 3.00 3.00 8.00
+
+Information Service Support Change Logs
+
+C M
+
+2.00 3.00 3.00 8.00 Information Security Monitoring Compliance Monitoring
+
+C M 2.00 3.00 3.00 8.00 Information Security Monitoring Privilege Usage Events
+
+C M
+
+3.00 3.00 3.00 9.00 Information Service Delivery Recovery Plans
+
+CP
+
+0.00 3.00 4.00 7.00 Information BOSS GR Data (Employee & contractors)
+
+IA
+
+1.00 3.00 2.00 6.00 Information Security Monitoring Authorization Events
+
+IA
+
+3.00 2.00 3.00 8.00 Information Security Monitoring Authentication Events
+
+IA
+
+3.00 2.00 3.00 8.00 Information Security Monitoring ACLs
+
+IA
+
+3.00 3.00 3.00 9.00 Information Security Monitoring CRLs
+
+IA
+
+3.00 3.00 3.00 9.00 Information User Directory Services Active Directory Services
+
+IA
+
+3.00 3.00 4.00 10.00 Information User Directory Services LDAP Repositories
+
+IA
+
+3.00 3.00 4.00 10.00 Information User Directory Services X.500 Repositories
+
+IA
+
+3.00 3.00 4.00 10.00 Information User Directory Services DBMS Repositories
+
+IA
+
+3.00 3.00 4.00 10.00 Information User Directory Services Registry Services
+
+IA
+
+3.00 3.00 4.00 10.00 Information User Directory Services Location Services
+
+IA
+
+3.00 3.00 4.00 10.00 Information User Directory Services Federated Services
+
+IA
+
+3.00 4.00 4.00 11.00 Information User Directory Services Virtual Directory Services
+
+IA
+
+3.00 3.00 4.00 10.00 Information User Directory Services Meta Directory Services
+
+IA
+
+3.00 3.00 4.00 10.00
+
+Information ITOS Incident Management
+
+IR
+
+2.00 3.00 3.00 8.00 Information Service Support Service Events
+
+IR 2.00 3.00 3.00 8.00 Information BOSS Data Classification
+
+RA
+
+3.00 1.00 1.00 5.00 Information Data Governance Risk Assessments
+
+RA
+
+1.00 2.00 2.00 5.00 Information Risk Management Risk Assessments
+
+RA
+
+1.00 2.00 2.00 5.00 Information Risk Management Business Impact Assessment.
+
+RA
+
+1.00 2.00 2.00 5.00 Information Risk Management VRA
+
+RA
+
+1.00 2.00 2.00 5.00 Information Risk Management TVM
+
+RA
+
+1.00 1.00 1.00 3.00 Information Service Delivery OLAs
+
+SA
+
+1.00 3.00 1.00 5.00 Information Data Governance Non-Production Data
+
+SA
+
+1.00 1.00 1.00 3.00 Information Security Monitoring NIPS Events
+
+SC
+
+3.00 3.00 3.00 9.00 Information Security Monitoring DLP Events
+
+SC
+
+3.00 2.00 3.00 8.00 Information Data Governance Information Leakage Metadata
+
+SI
+
+3.00 2.00 2.00 7.00 Information Data Governance Data Segregation
+
+SI 3.00 3.00 3.00 9.00 Information Security Monitoring Transformation Services
+
+SI
+
+1.00 3.00 3.00 7.00 Information Security Monitoring Session Events
+
+SI
+
+1.00 3.00 3.00 7.00 Information Security Monitoring Application Events
+
+SI
+
+1.00 3.00 3.00 7.00 Information Security Monitoring Network Events
+
+SI
+
+1.00 3.00 3.00 7.00
+
+Information Security Monitoring Computer Events
+
+SI
+
+1.00 3.00 3.00 7.00 Information Security Monitoring Host Intrusion Protection Systems (HIPS)
+
+SI 1.00 3.00 3.00 7.00 Information Security Monitoring Database Events
+
+SI
+
+1.00 3.00 3.00 7.00 Information Service Delivery Contracts
+
+PM
+
+1.00 2.00 1.00 4.00 Information ITOS PMO
+
+PM
+
+1.00 1.00 1.00 3.00 Information ITOS Strategy
+
+PM
+
+1.00 1.00 1.00 3.00 Information ITOS Roadmap
+
+PM
+
+1.00 1.00 1.00 3.00 Information ITOS Knowledge Management
+
+PM
+
+1.00 1.00 1.00 3.00 Information ITOS Service Management
+
+PM
+
+1.00 1.00 1.00 3.00 Information BOSS Risk Assessments
+
+PM
+
+1.00 2.00 1.00 4.00 Information BOSS Process Ownership
+
+PM
+
+1.00 2.00 1.00 4.00 Information BOSS Business Strategy
+
+PM
+
+1.00 1.00 2.00 4.00 Information Service Support Knowledge Repository
+
+PM
+
+1.00 1.00 1.00 3.00 Information Risk Management GRC
+
+PM 1.00 2.00 1.00 4.00 Information Risk Management DR & BC Plans
+
+PM
+
+1.00 2.00 2.00 5.00 Infrastructu re Services Virtual Infrastructure: Storage Virtualization Block-Based Virtualization Network-Based AC
+
+0.00 3.00 1.00 4.00 Infrastructu re Services Internal Infrastructure: Network Services Authoritative Time Source
+
+AU
+
+1.00 3.00 1.00 5.00 Infrastructu re Services Internal Infrastructure: Servers
+
+C M
+
+0.00 0.00 0.00 0.00

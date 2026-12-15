@@ -1,0 +1,151 @@
+[MRG10] Online Banking: Browser Security Project, Malware Research Group, Zorin Nexus Ltd., June 2010, <URL: http://malwareresearchgroup.com/wpcontent/uploads/2009/01/Online-Banking-Browser-Security-Project-June201013.zip>.
+
+[Mul10] Robert Mullins, The Biggest Cloud on the Planet is Owned by the Crooks, Network World, March 22, 2010, <URL: http://www.networkworld.com/community/node/58829>.
+
+[Nav10] Eliminating the Data Security and Regulatory Concerns of Using SaaS Applications, White Paper, Navajo Systems, January 2010, <URL: http://www.navajosystems.com/media/Virtual_Private_SaaS_White_Paper.pdf>.
+
+[Obe08a] Jon Oberheide, Evan Cooke, Farnam Jahanian, Empirical Exploitation of Live Virtual Machine Migration, Black Hat Security Conference, Washington, DC, February 2008, <URL: http://www.blackhat.com/presentations/bh-dc08/Oberheide/Whitepaper/bh-dc-08-oberheide-WP.pdf>.
+
+[Obe08b] Jon Oberheide, Evan Cooke, Farnam Jahanian, CloudAV: N-Version Antivirus in the Network Cloud, USENIX Security Symposium, Association, San Jose, CA, July 28August 1, 2008, <URL: http://www.eecs.umich.edu/fjgroup/pubs/usenix08cloudav.pdf>.
+
+[OECD80] OECD Guidelines on the Protection of Privacy and Transborder Flows of Personal Data, Organisation for Economic Co-operation and Development, September 23,1980, <URL: http://www.oecd.org/document/18/0,3746,en_2649_34255_1815186_1_1_1_1,00.ht ml>.
+
+[Opp03] David Oppenheimer, Archana Ganapathi, David Patterson, Why Do Internet Services Fail, and What Can Be Done About It?, 4th USENIX Symposium on Internet Technologies and Systems, March 2003, <URL: http://roc.cs.berkeley.edu/papers/usits03.pdf>.
+
+[Orm07] Tavis Ormandy, An Empirical Study into the Security Exposure to Hosts of Hostile Virtualized Environments, 2007, <URL: http://taviso.decsystem.org/virtsec.pdf>.
+
+[Ove10] Stephanie Overby, How to Negotiate a Better Cloud Computing Contract, CIO, April 21, 2010, <URL: http://www.cio.com/article/591629/How_to_Negotiate_a_Better_Cloud_Computing_ Contract>.
+
+[Owa10] Cloud-10 Multi Tenancy and Physical Security, The Open Web Application Security Project, Cloud Top Security Risks, August 30, 2010, <URL: https://www.owasp.org/index.php/Cloud10_Multi_Tenancy_and_Physical_Security>.
+
+[Pea09] Siani Pearson, Taking Account of Privacy When Designing Cloud Computing Services, International Conference on Software Engineering (ICSE) Workshop on Software Engineering Challenges of Cloud Computing, Vancouver, Canada, May 23, 2009.
+
+[Pep11a] Julianne Pepitone, Amazon EC2 Outage Downs Reddit, Quora, CNN Money, April 22, 2011, <URL: http://money.cnn.com/2011/04/21/technology/amazon_server_outage/index.htm>.
+
+[Pep11b] Julianne Pepitone, RSA Offers to Replace All SecurID Tokens after Hack Attack, CNN Money Tech, June 8, 2011, <URL: http://money.cnn.com/2011/06/08/technology/securid_hack/index.htm>.
+
+[Per11] By Juan Carlos Perez, Microsoft's Cloud BPOS Suite Suffers Outage Again, InfoWorld Inc., June 22, 2011, <URL: http://www.infoworld.com/d/applications/microsofts-cloud-bpos-suite-suffers-outageagain-050>.
+
+[Pon10] Larry Ponemon, Security of Cloud Computing Users, Ponemon Institute, May 12, 2010, <URL: http://www.ca.com/files/IndustryResearch/security-cloud-computingusers_235659.pdf>.
+
+[Pro07] Niels Provos, Dean McNamee, Panayiotis Mavrommatis, Ke Wang, Nagendra Modadugu, The Ghost in the Browser: Analysis of Web-based Malware, Hot Topics in Understanding Botnets (HotBots), April 10, 2007, Cambridge, Massachusetts, <URL: http://www.usenix.org/events/hotbots07/tech/full_papers/provos/provos.pdf>.
+
+[Pro09] Niels Provos, Moheeb Abu Rajab, Panayiotis Mavrommatis, Cybercrime 2.0: When the Cloud Turns Dark, Communications of the ACM, April 2009.
+
+[Pro10] Cloud Security and Privacy: Data Security and Storage, November 18, 2010, <URL http://mscerts.programming4.us/programming/Cloud%20Security%20and%20Privac y%20%20%20Data%20Security%20and%20Storage.aspx>.
+
+[Rag09] Steve Ragan, New Service Offers Cloud Cracking for WPA, The Tech Herald, December 8, 2009, <URL: http://www.thetechherald.com/article.php/200950/4906/New-service-offers-cloudcracking-for-WPA>.
+
+[Rap09] J.R. Raphael, Facebook Privacy Change Sparks Federal Complaint, PC World, February 17, 2009, <URL: http://www.pcworld.com/article/159703/facebook.html?tk=rel_news>.
+
+[Ref10] Security Within a Virtualized Environment: A New Layer in Layered Security, White Paper, Reflex Security, retrieved April 23, 2010, <URL:
+
+http://www.vmware.com/files/pdf/partners/security/security-virtualizedwhitepaper.pdf>.
+
+[Ris09] Thomas Ristenpart, Eran Tromer, Hovav Shacham, Stefan Savage, Hey, You, Get Off of My Cloud: Exploring Information Leakage in Third-Party Compute Clouds, ACM Conference on Computer and Communications Security, November 2009, <URL: http://cseweb.ucsd.edu/~hovav/dist/cloudsec.pdf>.
+
+[Row07] Brent R. Rowe, Will Outsourcing IT Security Lead to a Higher Social Level of Security?, Research Triangle Institute International, July 2007, <URL: http://weis2007.econinfosec.org/papers/47.pdf>.
+
+[Sar10] David Sarno, Los Angeles Police Department Switch to Google E-mail System Hits Federal Roadblock, Los Angeles Times, November 03, 2010, <URL: http://articles.latimes.com/2010/nov/03/business/la-fi-google-la-20101103>.
+
+[Sar11a] David Sarno, Google Facing Hurdles in Bid to Provide Email Service to Governments, Los Angeles Times, April 14, 2011, <URL: http://articles.latimes.com/2011/apr/14/business/la-fi-google-email-20110414>.
+
+[Sar11b] David Sarno, L.A. won't put LAPD on Google's cloud-based email system, Los Angeles Times, December 14, 2011, <URL: http://articles.latimes.com/2011/dec/14/business/la-fi-google-email-20111215>.
+
+[Sca11] Karen Scarfone, Murugiah Souppaya, Paul Hoffman, Guide to Security for Full Virtualization Technologies, Special Publication 800-125, National Institute of Standards and Technology, January 2011, <URL: http://csrc.nist.gov/publications/nistpubs/800-125/SP800-125-final.pdf >.
+
+[Sch00] Bruce Schneier, Crypto-Gram Newsletter, Software Complexity and Security, March 15, 2000, <URL: http://www.schneier.com/crypto-gram-0003.html#8>.
+
+[Sch10] Jeff Schnepper, Don't Like the Tax Law? Don't Shoot the IRS, MSN, March 10, 2010, <URL: http://articles.moneycentral.msn.com/Taxes/blog/page.aspx?post=1692029&_blg=1,1 619827>.
+
+[Sch11] Mathew J. Schwartz, Are You Ready for an FBI Server Takedown?, Information Week, July 01, 2011, <URL: http://www.informationweek.com/news/security/management/231000897>.
+
+[Sha08] Amit Shah, Kernel-based Virtualization with KVM, Linux Magazine, issue 86, January 2008, <URL: http://www.linuxmagazine.com/w3/issue/86/Kernel_Based_Virtualization_With_KVM.pdf>.
+
+[Sec05] VMware Vulnerability in NAT Networking, BugTraq, SecurityFocus, December 21, 2005, <URL: http://www.securityfocus.com/archive/1/420017 and http://www.securityfocus.com/bid/15998/>.
+
+[SECS09] Professional Services Contract, SAAS E-Mail & Collaboration Solution (SECS), City of Los Angeles, November 10, 2009, <URL: https://sites.google.com/a/lageecs.lacity.org/la-geecs-blog/home/faqs-1/C116359_c_11-20-09.pdf?attredirects=0&d=1>
+
+[She05] Tim Shelton, Remote Heap Overflow, ACSSEC-2005-11-25 - 0x1, <URL: http://packetstormsecurity.org/0512-advisories/ACSSEC-2005-11-25-0x1.txt>.
+
+[Sla09] Marco Slaviero, BlackHat Presentation Demo Vids: Amazon, part 4 of 5, AMIBomb, August 8, 2009, <URL: http://www.sensepost.com/blog/3797.html>.
+
+[Sob06] Charles H. Sobey, Laslo Orto, and Glenn Sakaguchi, Drive-Independent DataRecovery: The Current State-of-the-Art, IEEE Transactions on Magnetics, February 2006, <URL: http://www.actionfront.com/whitepaper/Drive%20Independent%20Data%20Recover y%20TMRC2005%20Preprint.pdf>.
+
+[Som11] Juraj Somorovsky et al., All Your Clouds Belong to Us – Security Analysis of Cloud Management Interfaces, ACM Cloud Computing Security Workshop (CCSW), Chicago, October 21, 2011.
+
+[Sto02] Gary Stoneburner, Alice Goguen, and Alexis Feringa, Risk Management Guide for Information Technology Systems, SP 800-30, NIST, July 2002, <URL: http://csrc.nist.gov/publications/nistpubs/800-30/sp800-30.pdf>.
+
+[Sto10] Jon Stokes, EMC's Atmos Shutdown Shows Why Cloud Lock-in is Still Scary, Ars Technica, July 2010, <URL: http://arstechnica.com/business/news/2010/07/emcsatmos-shutdown-shows-why-cloud-lock-in-is-still-scary.ars>.
+
+[Sut09] John D. Sutter, Twitter Hack Raises Questions about 'Cloud Computing', CNN, July 16, 2009, <URL: http://edition.cnn.com/2009/TECH/07/16/twitter.hack/>.
+
+[Swa06] Marianne Swanson, Joan Hash, Pauline Bowen, Guide for Developing Security Plans for Federal Information Systems, NIST, Special Publication 800-18, Revision 1, February 2006, <URL: http://csrc.nist.gov/publications/nistpubs/800-18-Rev1/sp80018-Rev1-final.pdf>.
+
+[UCG10] Cloud Computing Use Cases White Paper, Version 4.0, Cloud Computing Use Case Discussion Group, July 2, 2010, <URL: http://opencloudmanifesto.org/Cloud_Computing_Use_Cases_Whitepaper-4_0.pdf>.
+
+[Val08] Craig Valli, Andrew Woodward, The 2008 Australian Study of Remnant Data Contained on 2nd Hand Hard Disks: The Saga Continues, The 6th Australian Digital Forensics Conference, Perth, Western Australia, December 1-3, 2008, <URL: http://conferences.secau.org/proceedings/2008/forensics/Valli%20and%20Woodward %202008%20remnant%20Data%20saga%20continues.pdf>.
+
+[Vaq09] Luis M. Vaquero1, Luis Rodero-Merino1, Juan Caceres, Maik Lindner, A Break in the Clouds: Towards a Cloud Definition, Computer Communication Review (CCR) Online, Short technical Notes, January 2009, <URL: http://ccr.sigcomm.org/online/files/p50-v39n1l-vaqueroA.pdf>.
+
+[Vie09] Kleber Vieira, Alexandre Schulter, Carlos Westphall, Carla Westphall, Intrusion Detection Techniques in Grid and Cloud Computing Environment, IT Professional, IEEE Computer Society, August 26, 2009.
+
+[Vij11] Jaikumar Vijayan, City of Los Angeles May Sue over Delays in Google Apps Project, Computer World, April 18, 2011, <URL: http://computerworld.co.nz/news.nsf/management/city-of-los-angeles-may-sue-overdelays-in-google-apps-project-report>.
+
+[Vmw09] VMware Hosted Products and Patches for ESX and ESXi Resolve a Critical Security Vulnerability, VMware Security Advisory, VMSA-2009-0006, <URL: http://www.vmware.com/security/advisories/VMSA-2009-0006.html>.
+
+[Vmw10] VMware vShield: Virtualization-Aware Security for the Cloud, product brochure, 2010, <URL: http://www.vmware.com/files/pdf/vmware-vshield_br-en.pdf>.
+
+[Wai08] Phil Wainewright. Many Degrees of Multi-tenancy, ZDNET News and Blogs, June 16, 2008, <URL: http://blogs.zdnet.com/SAAS/?p=533>.
+
+[Wal10] Hannah Wald, Cloud Computing for the Federal Community, IAnewsletter, Vol. 13, No. 2, Information Assurance Technology Analysis Center, Spring 2010.
+
+[Wei09] Jinpeng Wei, Xiaolan Zhang, Glenn Ammons, Vasanth Bala, Peng Ning, Managing Security of Virtual Machine Images in a Cloud Environment, ACM Cloud Computing Security Workshop (CCSW’09) , Chicago, Illinois, November 13, 2009.
+
+[Wei11] Thilo Weichert, Cloud Computing and Data Privacy, The Sedona Conference, Working Group on International Electronic Information Management, Discovery & Disclosure, February 2011, <URL: https://www.datenschutzzentrum.de/cloudcomputing/20100617-cloud-computing-and-data-privacy.pdf>.
+
+[Whi09] Lance Whitney, Amazon EC2 Cloud Service Hit by Botnet, Outage, December 11, 2009, CNET News, <URL: http://news.cnet.com/8301-1009_3-10413951-83.html>.
+
+[Wil10] Matt Williams, All Eyes are on Los Angeles as City Deploys Cloud-Based E-Mail, Government Technology, February 10, 2010, <URL: http://www.govtech.com/gt/744804?id=744804&full=1&story_pg=1>.
+
+[Xen08] Xen Architecture Overview, Version 1.2, Xen Wiki Whitepaper, February 13, 2008, <URL: http://wiki.xensource.com/xenwiki/XenArchitecture?action=AttachFile&do=get&targ et=Xen+Architecture_Q1+2008.pdf>.
+
+[You07] Greg Young, Neil MacDonald, John Pescatore, Limited Choices are Available for Network Firewalls in Virtualized Servers, Gartner, Inc., ID Number: G00154065, December 20, 2007, <URL: http://www.reflexsystems.com/Content/News/20071220GartnerVirtualSecurityReport.pdf>.
+
+[You08] Lamia Youseff, Maria Butrico, Dilma Da Silva, Toward a Unified Ontology of Cloud Computing, Grid Computing Environments Workshop (GCE08), held in conjunction with SC08, November 2008, <URL: http://www.cs.ucsb.edu/~lyouseff/CCOntology/CloudOntology.pdf>.
+
+[Zet09a] Kim Zetter, FBI Defends Disruptive Raids on Texas Data Centers, Wired Magazine, April 7, 2009, <URL: http://www.wired.com/threatlevel/2009/04/data-centers-ra/>.
+
+[Zet09b] Kim Zetter, Bank Sends Sensitive E-mail to Wrong Gmail Address, Sues Google, Wired Magazine, September 21, 2009, <URL: http://www.wired.com/threatlevel/2009/09/bank-sues-google/>.
+
+Appendix A—Acronyms
+
+CAPTCHA Completely Automated Public Turing test to tell Computers and Humans Apart CRM Customer Relationship Management
+
+ESI Electronically Stored Information
+
+FISMA Federal Information Security Management Act FOIA Freedom of Information Act FTP File Transfer Protocol
+
+HIPAA Health Insurance Portability and Accountability Act HVAC Heating, Ventilation, and Air Conditioning
+
+IA Information Assurance IaaS Infrastructure as a Service
+
+MX Mail eXchange
+
+NARA National Archives and Records Administration NAT Network Address Translation
+
+OECD Organization for Economic Co-operation and Development OMB Office of Management and Budget
+
+PaaS Platform as a Service PCI DSS Payment Card Industry Data Security Standard PDP Policy Decision Point PEP Policy Enforcement Point PIA Privacy Impact Assessment PII Personally Identifiable Information
+
+SaaS Software as a Service SSAE Standards for Attestation Engagements SORN System of Records Notice SECS SaaS E-mail and Collaboration Solution SAML Security Assertion Markup Language SLA Service Level Agreement SOAP Simple Object Access Protocol (originally) SPI Sensitive Personal Information
+
+US-CERT United States Computer Emergency Readiness Team
+
+WPA WiFi Protected Access
+
+XACML eXtensible Access Control Markup Language XML eXtensible Markup Language
+
+Appendix B—Online Resources The table below contains a list of online resources that may be helpful to security professionals and other readers of this publication in gaining a greater understanding of cloud computing security and privacy issues and possible mitigations.
+
+Resource Description URL DRAFT Cloud Computing Synopsis and Recommendations, NIST, May 2011 http://csrc.nist.gov/publications/drafts/800-146/Draft-NISTSP800-146.pdf Challenging Security Requirements for US Government Cloud Computing Adoption (Draft), Cloud Security Working Group, NIST, November http://collaborate.nist.gov/twiki-cloudcomputing/pub/CloudComputing/CloudSecurity/NIST_Securi ty_Requirements_for_US_Government_Cloud.pdf Top Threats to Cloud Computing, V1.0, Cloud Security Alliance, March 2010 http://www.cloudsecurityalliance.org/topthreats/csathreats. v1.0.pdf Privacy Recommendations for the Use of Cloud Computing by Federal Departments and Agencies, CIO Council, Privacy Committee, August 19,2010 http://www.cio.gov/documents/Privacy-RecommendationsCloud-Computing-8-19-2010.docx Security Guidance For Critical Areas of Focus in Cloud Computing, V2.1, Cloud Security Alliance, December 2009 http://www.cloudsecurityalliance.org/csaguide.pdf Cloud Computing Risk Assessment, European Network and Information Security Agency, November 2009 http://www.enisa.europa.eu/act/rm/files/deliverables/cloud -computing-risk-assessment/at_download/fullReport The 10 Worst Cloud Outages (and what we can learn from them), J R Raphael, InfoWorld, June 27, 2011 http://www.infoworld.com/d/cloud-computing/the-10worst-cloud-outages-and-what-we-can-learn-them-902 The Future of Cloud Computing, Version 1.0, Commission of the European Communities, Expert Group on Cloud Computing, January 2010 http://cordis.europa.eu/fp7/ict/ssai/docs/cloud-reportfinal.pdf

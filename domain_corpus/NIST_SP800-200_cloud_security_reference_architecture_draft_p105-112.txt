@@ -1,0 +1,363 @@
+7 REFERENCES
+
+[1] L. Badger, D. Berstein, R. Bohn, F. de Valux, M. Hogan, J. Mao, J. Messina, K. Mills, A. Sokol, J. Tong, F. Whiteside, and D. Leaf, US government cloud computing technology roadmap volume 1: High-priority requirements to further USG agency cloud computing adoption (NIST SP 500-293, Vol. 1), National Institute of Standards and Technology, U.S. Department of Commerce (2011). http://www.nist.gov/itl/cloud/upload/SP_500_293_volumeI-2.pdf [2] L. Badger, R. Bohn, S. Chu, M. Hogan, F. Liu, V. Kaufmann, J. Mao, J. Messina, K. Mills, A. Sokol, J. Tong, F. Whiteside, and D. Leaf, US government cloud computing technology roadmap volume II: Useful information for cloud adopters (NIST SP 500-293, Vol. 2), National Institute of Standards and Technology, U.S. Department of Commerce (2011). http://www.nist.gov/itl/cloud/upload/SP_500_293_volumeII.pdf [3] L. Badger, T. Grance, R. Patt-Corner, and J. Voas, Cloud computing synopsis and recommendations (NIST SP 800-146), National Institute of Standards and Technology, U.S. Department of Commerce (2012). http://csrc.nist.gov/publications/nistpubs/800-146/sp800146.pdf [4] Committee on National Security Systems, Security categorization and control selection for national security systems (CNSSI No. 1253, Ver. 2) (2012). http://www.cnss.gov/Assets/pdf/Final_CNSSI_1253.pdf [5] K. Dempsey, N.S. Chawla, A. Johnson, R. Johnston, A.C. Jones, A. Orebaugh, M. Scholl, and K. Stine, Information security continuous monitoring (ISCM) for federal information systems and organizations (NIST SP 800-137), National Institute of Standards and Technology, U.S. Department of Commerce (2011) http://csrc.nist.gov/publications/nistpubs/800-137/SP800-137-Final.pdf [6] Federal Information Security Management Act of 2002, Tit. III, E-Government Act of 2002, Pub. L. No. 107-296 (Tit. X), 116 Stat. 2259; Pub. L. No. 107-347 (Tit. III), 116 Stat. 2946.
+
+44 U.S.C. Ch. 35, Subchapters II and III, codified at 40 U.S.C. §11331, 15 U.S.C. 278g-3 & 4 (2002). http://csrc.nist.gov/drivers/documents/FISMA-final.pdf [7] M. Hogan, F. Liu, L. Sokol, and J. Tong, NIST Cloud Computing Standards Roadmap (NIST SP 500-291), National Institute of Standards and Technology, U.S. Department of Commerce (2011). http://www.nist.gov/customcf/get_pdf.cfm?pub_id=909024 [8] W. Jansen and T. Grance, Guidelines on security and privacy in public cloud computing (NIST SP 800-144). National Institute of Standards and Technology, U.S. Department of Commerce (2011). http://csrc.nist.gov/publications/nistpubs/800-144/SP800-144.pdf [9] Joint Task Force Transformation Initiative, Guide for applying the risk management framework to federal information systems: A security life cycle approach (NIST SP 800-37,
+
+Rev. 1), National Institute of Standards and Technology, U.S. Department of Commerce (2010). http://csrc.nist.gov/publications/nistpubs/800-37-rev1/sp800-37-rev1-final.pdf [10] Joint Task Force Transformation Initiative, Recommended security controls for federal information systems and organizations (NIST SP 800-53, Rev. 3), National Institute of Standards and Technology, U.S. Department of Commerce (2010). http://csrc.nist.gov/publications/nistpubs/800-53-Rev3/sp800-53-rev3-final_updatederrata_05-01-2010.pdf [11] V. Kundra, 25 point implementation plan to reform federal information technology management, The White House, U.S. Chief Information Officer, (2010). https://cio.gov/wpcontent/uploads/downloads/2012/09/25-Point-Implementation-Plan-to-Reform-FederalIT.pdf [12] V. Kundra, Federal cloud computing strategy, The White House, U.S. Chief Information Officer, (2011). http://www.whitehouse.gov/sites/default/files/omb/assets/egov_docs/federal-cloudcomputing-strategy.pdf [13] F. Liu, J. Tong, J. Mao, R. Bohn, J. Messina, L. Badger, and D. Leaf, NIST Cloud Computing Reference Architecture (NIST SP 500-292), National Institute of Standards and Technology, U.S. Department of Commerce (2011). http://www.nist.gov/customcf/get_pdf.cfm?pub_id=909505 [14] P. Mell and T. Grance, The NIST definition of cloud computing (NIST SP 800-145), National Institute of Standards and Technology, U.S. Department of Commerce (2011) http://csrc.nist.gov/publications/nistpubs/800-145/SP800-145.pdf [15] C. Metz, DDoS attack rains down on Amazon cloud: Code haven tumbles from sky. The Register (2009, October 5). http://www.theregister.co.uk/2009/10/05/amazon_bitbucket_outage/ [16] Information Technology Laboratory (ITL), Standards for Security Categorization of Federal Information Processing Systems (FIPS PUB 199), National Institute of Standards and Technology, U.S. Department of Commerce (2004). http://csrc.nist.gov/publications/fips/fips199/FIPS-PUB-199-final.pdf [17] Information Technology Laboratory (ITL), Minimum Security Requirements for Federal Information and Information Systems (FIPS PUB 200), National Institute of Standards and Technology, U.S. Department of Commerce (2006). http://csrc.nist.gov/publications/fips/fips200/FIPS-200-final-march.pdf [18] U.S. Office of Management and Budget, Securing agency information systems (Circular A130, Section 8b (3)) (2000). http://csrc.nist.gov/drivers/documents/a130trans4.pdf [19] Z. Xiao and Y. Xiao, “Security and Privacy in Cloud Computing”, IEEE Communications Surveys & Tutorials, (2013). http://yangxiao.cs.ua.edu/IEEE_COMST_2013_Cloud_Computing.pdf
+
+8 ANNEX A: TRUSTED COMPUTING INITIATIVE REFERENCE ARCHITECTURE
+
+9 ANNEX B: MAPPING TO NIST SP 800-53 SECURITY CONTROL FAMILIES
+
+10 ANNEX C: GENERIC HEAT MAP
+
+11 ANNEX D: AGGREGATED DATA 11.1 ACTORS-BASED DATA AGGREGATION LEGEND: In the table below “X” - indicates that the Security Component should be implemented by the Actor to secure the Consumer’s applications and data in the Cloud. “A” - indicates that the Security Component should be implemented internally, independent of the Consumer’s data, for administrative or best practice reasons. “B” – is specific to Business Brokers only, and indicates that the Security Component should be implemented to secure the cloud computing business-oriented service. The marking also emphasizes that the Business Broker only provides business and relationship services, and does not have any contact with the Consumer’s data migrated to the cloud. “ “ – no marking or blank cell - indicates that the Security Component cannot be implemented by the particular Actor or is not necessary in securing the cloud Ecosystem.
+
+Security components descriptions available on CSA's interactive site: https://research.cloudsecurityalliance.org/tci/ or https://research.cloudsecurityalliance.org/tci/index.php/explore/
+
+Consu mer
+
+Provid er
+
+Broker
+
+Carrier
+
+Auditor
+
+IaaS PaaS SaaS
+
+IaaS PaaS SaaS
+
+IaaS PaaS SaaS
+
+A L L
+
+A L L Domain High-level Security Component Mid-level Security Component Low-level Security Component 800-53 Fami
+
+BOSS Compliance Intellectual Property Protection
+
+A C X A A X X X A A A X A BOSS Data Governance Handling/ Labeling/ Security Policy
+
+A C X X X X X X A A A X A BOSS Data Governance Clear Desk Policy
+
+A C A A A A A A A A A X A BOSS Data Governance Rules for Information Leakage Prevention
+
+A C X A A
+
+X X X
+
+B B B
+
+X
+
+BOSS Human Resource Security Employee Awareness
+
+A T A A A A A A A A A X A BOSS Security Monitoring Market Threat Intelligence
+
+A T A A A
+
+X X X
+
+B B B
+
+X
+
+A
+
+BOSS Security Monitoring Knowledge Base
+
+A T A A A
+
+A A A
+
+B B B
+
+A
+
+BOSS Compliance Audit Planning
+
+A U A A A A A A B B B A A BOSS Compliance Internal Audits
+
+A U A A A A A A B B B A A BOSS Security Monitoring Event Mining
+
+A U X X A
+
+A X X
+
+B B B
+
+A
+
+BOSS Security Monitoring Event Correlation
+
+A U X X A
+
+A X X
+
+B B B
+
+A
+
+BOSS Security Monitoring Email Journaling
+
+A U X X A
+
+A X X
+
+B B B
+
+A
+
+BOSS Security Monitoring User Behaviors and Profile Patterns
+
+A U X X A
+
+A X X
+
+B B B
+
+X
+
+A BOSS Legal Services E-Discovery
+
+A U X X X X X X A A A A A BOSS Legal Services Incident Response Legal Preparation
+
+A U X X X X X X A A A A
+
+BOSS Internal Investigations Forensic Analysis
+
+A U X X X X X X A A A X A BOSS Internal Investigations e-Mail Journaling
+
+A U A A A A A A A A A A A BOSS Compliance Independent Audits
+
+C A A A A A A A B B B A A BOSS Compliance Third Party Audits
+
+C A A A A A A A B B B X A BOSS Operational Risk Management Business Impact Analysis
+
+C P A A A X X X A A A A A BOSS Operational Risk Management Business Continuity
+
+C P X A A X X X B B B X
+
+BOSS Operational Risk Management Crisis Management
+
+I R A A A
+
+X X X
+
+B B B
+
+A
+
+A BOSS Operational Risk Management Risk Management Framework
+
+I R A A A
+
+A A A
+
+A A A
+
+A
+
+A BOSS Operational Risk Management Independent Risk Management
+
+I R A A A
+
+X X X
+
+B B B
+
+A
+
+A BOSS Security Monitoring Database Monitoring
+
+I R X A
+
+A X X
+
+B B B
+
+A
+
+BOSS Security Monitoring Application Monitoring
+
+I R X X X
+
+A X X
+
+B B B
+
+A
+
+BOSS Security Monitoring Endpoint Monitoring
+
+I R X X X
+
+A A A
+
+B B B
+
+A
+
+BOSS Security Monitoring Cloud Monitoring
+
+I R X X X
+
+X X X
+
+B B B
+
+A
+
+BOSS Data Governance Secure Disposal of Data
+
+M P X A A
+
+X X X
+
+A A A
+
+X
+
+A BOSS Human Resource Security Employee Termination
+
+P S X X X X X X B B B A A BOSS Human Resource Security Employment Agreements
+
+P S X X X
+
+X X X
+
+B B B
+
+A
+
+A BOSS Human Resource Security Background Screening
+
+P S X X X
+
+X X X
+
+B B B
+
+A
+
+A BOSS Human Resource Security Job Descriptions
+
+P S X X X
+
+X X X
+
+B B B
+
+A BOSS Human Resource Security Roles and Responsibilities
+
+P S X X X
+
+X X X
+
+B B B
+
+A
+
+A BOSS Human Resource Security Employee Code of Conduct
+
+P S X X X
+
+X X X
+
+B B B
+
+X
+
+A BOSS Compliance Information Systems Regulatory Mapping
+
+R A A A A
+
+X X X
+
+B B B
+
+A
+
+A BOSS Data Governance Data Ownership - Personnel Responsibilities/ Stewardship
+
+R A X X X
+
+A X X
+
+A A A
+
+A
+
+A BOSS Data Governance Data Classification
+
+R A X X X X X X A A A A A BOSS Security Monitoring Managed (Outsourced) Security Services
+
+S A X X X
+
+A X X
+
+B B B
+
+A
+
+BOSS Legal Services Contracts
+
+S A X X X X X X A A A X A BOSS Security Monitoring Honeypot
+
+S C A A
+
+A A
+
+A
+
+BOSS Security Monitoring Real Time Internetwork Defense (SCAP)
+
+S C A A A
+
+X X X
+
+B B B
+
+A
+
+BOSS Data Governance Rules for Data Retention
+
+S I
+
+A A A X X X B B B A A BOSS Security Monitoring Security Information and Event Management (SIEM) Platform
+
+S I
+
+X X A
+
+A X X
+
+B B B
+
+A
+
+A BOSS Security Monitoring Anti-Phishing
+
+S I
+
+A A A
+
+A A A
+
+B B B
+
+X
+
+BOSS Compliance Contract/ Authority Maintenance
+
+P M X X A
+
+A A X
+
+B B B
+
+A
+
+A

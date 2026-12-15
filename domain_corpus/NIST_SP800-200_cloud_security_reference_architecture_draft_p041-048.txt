@@ -1,0 +1,111 @@
+3 SECURITY REFERENCE ARCHITECTURE: DATA ANALYSIS METHODOLOGY The SRA leverages the CSA TCI-RA shown in Annex A. To accomplish this, the team that authored this publication extracted all of the capabilities described in the TCI-RA while preserving the path to the three root-domains (Business Operation Support Service [BOSS], Information Technology Operation and Support [ITOS], and Security and Risk Management [S&RM]) and generated a total set of 346 Security Components. An example of the resulting data collection form is shown in Table 1. Table 1: Example of SRA Data Collection Form with the Set of Security Components
+
+For a particular deployment model (Public cloud in the example presented in this publication), the collected data was aggregated, validated, and processed as part of the data analysis methodology presented in this section. 3.1 DATA COLLECTION The data collection effort was focused on populating the SRA formal model by assessing the applicability of each Security Component for a given cloud instance. Accordingly, each blank cell
+
+under each Actor heading (note the cloud Consumer, cloud Provider, etc. columns in Table 1) was marked with one of the following:
+
+• “X” to indicate that the Security Component should be implemented by the Actor to secure the Consumer’s applications and data in the Cloud.
+
+• “A” to indicate that the Security Component should be implemented internally, independent of the Consumer’s data, for administrative or best practice reasons.
+
+• “B,” specific to Business Brokers only, to indicate a Security Component that is implemented to secure the cloud computing business-oriented service. The marking also emphasizes that the Business Broker only provides business and relationship services, and does not have any contact with the Consumer’s data migrated to the cloud.
+
+• A blank cell indicates that the Security Component cannot be implemented by the particular Actor or is not necessary in securing the cloud Ecosystem. In the process of collecting data, the definitions provided by CSA for the capabilities identified in the TCI-RA were used to better determine the applicability of the Security Component to the given cloud instance for each Actor. The purpose of the markings is to provide Consumers with a reference they can use to identify the Security Components that are applicable for a particular cloud service model. The markings also indicate which Actor(s) in the cloud Ecosystem – Consumer, Provider, or Broker, in most cases – is responsible for a particular Security Component based on the use case or type of cloud service offered.6 As indicated by the data sets, there are areas in which the responsibility for a particular Security Component may reside with multiple Actors depending on the specifics of the Component and the particular use case. It is important to distinguish between responsibility for identifying and setting Security Components requirements and for implementing them. The Consumer is always accountable for ensuring that all appropriate provisions for an effective security control environment are identified and implementation requirements are in place. This accountability cannot be relinquished. For some Security Components in certain cloud service models, the Consumer is both accountable and responsible for implementation. For example, “Security Monitoring Services - Endpoint Monitoring” is a Security Component that, regardless of the service model, can only be implemented by the Consumer. Even when responsibility for implementation is outsourced to another Actor, if a Security Component is applicable, the Consumer remains accountable for identifying that Security Component and for requiring implementation through contractual means. For example, “Data Governance – Secure Disposal of Data” is a Security Component that the Consumer may be able to implement for a IaaS
+
+6 Many of the Security Components are common and should be considered by all Actors (organizations) for implementation in their internal operations as well as in cloud-based service offering operations.
+
+service model but needs to be implemented by Provider(s) for all other service models. The Consumer needs to ensure through contractual means that the Component is properly implemented by the Provider(s) of the cloud services. 3.2 DATA AGGREGATION AND VALIDATION The data collected for a Public cloud (as described in Sec. 3.1) is aggregated for all Actors in a servicecentric way, to facilitate data validation using the Security Conservation Principle defined in Sec.
+
+2.4.9. The same data was then also aggregated for all cloud service models in an Actor-centric way to allow for a better understanding of the dynamics as the responsibilities for implementing the full set of Security Components shift among Actors with changes in the service model. Figure 10 captures graphically the derivation of the Security Components, the data collection process, and the two types of data aggregation used to analyze the set of Security Components for each cloud service model.
+
+Figure 10: Security Components Overview
+
+The first type of data aggregation applied to each deployment model is cloud Actor-centric. For each Actor, the data collected for the core set of Security Components for each service model is gathered on one matrix in adjacent columns (for an example of a Public cloud deployment model, see Annex D 11.1) to highlight the level of control the Actor has over the implementation of each Security Component and how this level increases or diminishes depending upon the service model. The second type of data aggregation applied to each deployment model is cloud Ecosystem-centric. For each type of service, the data collected for the core set of Security Components for each Actor is gathered on one matrix in adjacent columns (for an example of a Public cloud deployment model, see Annex D 11.2) to highlight the shared responsibilities among Actors involved in constructing and securing the cloud Ecosystem for implementing the identified Security Components. This type of aggregation also highlights the Security Conservation Principle described in Sec. 2.4.9. The accuracy of the data collected for each cloud deployment mode was verified and data was validated in both aggregation scenarios by ensuring that:
+
+1. In the Actor-centric aggregation type, the Consumer’s responsibility for implementing Security Components is higher for an IaaS deployment and decreases for a PaaS deployment, reaching minimum for a SaaS deployment. Conversely, the combined responsibility for the Provider and Technical Broker increases significantly from an IaaS deployment to a PaaS deployment to a SaaS deployment, where it reaches the maximum.
+
+2. In the Ecosystem-centric aggregation type, the cumulative set of Security Components implemented by all Actors involved in the cloud Ecosystem remains the same regardless of the deployment (IaaS, PaaS, or SaaS). It is important to note that based on NIST SP 500-292, NIST Cloud Computing Reference Architecture definitions of the Carrier, the data collected for this Actor and its security responsibilities do not vary with the cloud deployment or service model. This is due to the Carrier’s unique role of securing the data in transit between the Consumer and the cloud. All other transport roles and responsibilities within the cloud are attributed to the Provider. The data collected for and responsibilities attributed to the Auditor also do not change with the cloud deployment or service model, since the SRA only addresses the core set of Security Components necessary to be implemented to secure the Actor’s auditing environment. 3.3 DERIVING THE SECURITY RESPONSIBILITIES FOR THE INTERMEDIARY PROVIDER AND TECHNICAL BROKER The overall core set of Security Components that a Technical Broker or Intermediary Provider should analyze and implement (in addition to the baseline set of Security Components all Actors should implement) to secure the cloud Ecosystem were determined using the following steps:
+
+1. Identify the “floor” or lowest service layer of the Technical Broker or Intermediary Provider (e.g., “Infrastructure” layer if the Broker builds its services supplementing an IaaS Provider).
+
+2. Identify the “ceiling” or highest service layer of the Technical Broker or Intermediary Provider (e.g., “Platform” layer if the Broker offers PaaS services).
+
+3. Extract from the data sets provided in Annex D the Primary Provider set of Security Components corresponding to the [floor]aaS and the one corresponding to the [ceiling]aaS.
+
+4. Perform a logical subtraction of the [floor]aaS from the [ceiling]aaS. Figure 11 illustrates this approach.
+
+Figure 11: Security Components for Technical Broker & Intermediary Provider 3.4 MAPPING SECURITY COMPONENTS TO SECURITY CONTROL FAMILIES NIST SP 500-293 Volume II (Draft), US Government Cloud Computing Technology Roadmap Volume II: Useful Information for Cloud Adopters identifies the need for clarification of security control roles and responsibilities as a challenging security requirement. To address this issue, this publication maps the Security Components identified in the SRA to the NIST SP 800-53 security control families. This mapping is necessary to set a common ground for agency Consumers and for Providers and Brokers in the private sector.
+
+This section outlines the process used to map the Security Components to the security control families of NIST SP 800-53. The mapping or assignment of the Security Components to one of the eighteen families of security controls identified in NIST SP 800-53 was accomplished by sorting each Component into the “best fit” security control family. It is important to note that this mapping is not based upon particular security controls defined in NIST SP 800-53, since each Security Component may be associated with multiple NIST SP 800-53 security controls that often belong to different control families. In the data collection forms presented in Sec. 3, the SRA Security Components preserved the three root-domains and service layers identified by the TCI-RA capabilities (see also Table 2). Table 2: TCI Reference Architecture - Domains and Service Layer DOMAINS SERVICE LAYERS Business Operations Support Services (BOSS) Infrastructure Services Information Technology Operations and Support (ITOS) Information Services Security and Risk Management (S&RM) Application Services
+
+Presentation Services
+
+The eighteen security control families identified in NIST SP 800-53 are listed in Table 3. Annex B depicts the mapping of the Security Components to the NIST SP 800-53 security control families using the color code presented in Table 3. Table 3: NIST SP 800-53 Control Families - Assigned Color Codes ID Color Code Family Name ID Color Code Family Name AC
+
+Access Control MP
+
+Media Protection AT
+
+Awareness and Training PE
+
+Physical and Environmental Protection AU
+
+Audit and Accountability PL
+
+Planning CA
+
+Security Assessment and Authorization PS
+
+Personnel Security CM
+
+Configuration Management RA
+
+Risk Assessment CP
+
+Contingency Planning SA
+
+System and Services Acquisition IA
+
+Identification and Authentication SC
+
+System and Communications Protection IR
+
+Incident Response SI
+
+System and Information Integrity MA
+
+Maintenance PM
+
+Program Management Consumers can quickly identify Security Component/security control family pairs by consulting the color codes diagram in Annex B. For example, a large number of Presentation Layer – Presentation Modality and Security and Risk Management Infrastructure – Infrastructure Protection Security Components are mapped to the Access Control (AC) family and therefore coded to the shade of blue shown in Table 3 in the top left-hand corner.
+
+3.5 EMPIRICAL DATA ANALYSIS AND THE GENERIC HEAT MAP When the Consumer migrates a service to the Cloud (e.g., to a Public cloud), the Consumer may review and customize the data set presented in this document for its particular use case. The customized Ecosystem-centric aggregated data for all three types of services (IaaS, PaaS, and SaaS) for the deployment model that best fits the Consumer’s needs (e.g., Annex D 11.2 for a Public cloud data set) can be used to generate an overall heat map that identifies, in a unified view, the Security Components that require special attention for a particular deployment model, regardless of the service model elected by the Consumer. Even though Consumers remain responsible for identifying all Security Components and controls that need to be implemented to secure their application or service migrated to the cloud, they can use such a heat map as a means for visualizing the distribution of responsibilities for implementing these Security Components between Consumers and Providers and/or Brokers. Consumers can use the heat map to identify the Security Components that, for a particular deployment mode and regardless of the service model, fall under the Provider(s) and/or Broker’s responsibility for implementation as opposed to the Security Components that fall under their own responsibility. The heat map represents in “hot” colors the Security Components where the Consumer loses the ability to implement and manage the Security Component and associated security controls. The “warm” colors are used to represent the Security Components where both Consumer and Provider share responsibility (depending on the service type). The “cool” colors represent the Security Components where the Consumer keeps control of (and is responsible for) implementing the security mechanisms in the cloud Ecosystem. The heat map can then be used to identify those Security Components (i.e., the “hot” and “warm” components) and the security controls that need to be specified in SLAs and contracts with Providers, Brokers, and Carriers. The legend for the colors used in the heat map is shown in Fig. 12.
+
+[AX AX AX] => 3.0
+
+[XX AX AX] => 2.5 [XA AX AX] => 2.0 [XX XX AX] => 2.0 [XA XX AX] => 1.5 [XX XX XX] => 1.5 [XA XA AX] => 1.0 [XA XX XX] => 1.0 [XA XA XX] => 0.5 [XA XA XA] => 0.0 AA AA AA => admin only Null cells Figure 12: Legend of the Generic Heat Map To generate a heat map for a particular deployment model (e.g., Public cloud), the data for the Consumer and the Provider is extracted from each row of the Ecosystem-centric data form (e.g., Annex D for a Public cloud) for all three service models (see the columns labeled IaaS, PaaS, and SaaS in Table 4). The data is then formatted as a vector. Table 4: Security Component - Vector Generation
+
+IaaS
+
+PaaS
+
+SaaS
+
+A L L A L L
+
+Consumer Provider Broker
+
+Consumer Provider Broker
+
+Consumer Provider Broker
+
+Carrier
+
+Auditor Domain High-level Security Component Mid-level Security Component Low-level Security Componen t 800-53 Family
+
+BOSS Compliance Contract/ Authority Maintenance
+
+PM
+
+X A B
+
+X A B A X B X A | | | | | | EXTRACTED VECTOR: [X A, X A, A X]

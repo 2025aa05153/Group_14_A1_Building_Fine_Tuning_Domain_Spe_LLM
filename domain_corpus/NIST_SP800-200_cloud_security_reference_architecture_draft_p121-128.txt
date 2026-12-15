@@ -1,0 +1,1053 @@
+Informat ion Service s Risk Management Threat and Vulnerability Management (TVM)
+
+R A X X X
+
+A A X
+
+B B B
+
+x
+
+Informat ion Service s Service Delivery OLAs
+
+S A A A A
+
+A A A
+
+A A A
+
+A
+
+Informat ion Service s Data Governance Non-Production Data
+
+S A X X X
+
+A X X
+
+B B B
+
+A
+
+Informat ion Service s Security Monitoring Network Intrusion Prevention System (NIPS) Events
+
+S C X A A
+
+X X X
+
+B B B
+
+A
+
+Informat ion Service s Security Monitoring Data Loss Prevention (DLP) Events
+
+S C X A A
+
+X X X
+
+B B B
+
+A
+
+Informat ion Service s Data Governance Information Leakage Metadata
+
+S I
+
+X X A
+
+A A X
+
+B B B
+
+A
+
+Informat ion Service s Data Governance Data Segregation
+
+S I
+
+X A
+
+X X X
+
+B B B
+
+X
+
+Informat ion Service s Security Monitoring Transformation
+
+S I
+
+X X A
+
+X X X
+
+B B B
+
+A
+
+Informat ion Service s Security Monitoring Session Events
+
+S I
+
+X X A
+
+X X X
+
+B B B
+
+A
+
+Informat ion Service s Security Monitoring Application Events
+
+S I
+
+X X A
+
+A A X
+
+B B B
+
+A
+
+Informat ion Service s Security Monitoring Network Events
+
+S I
+
+X X A
+
+A X X
+
+B B B
+
+X
+
+Informat ion Service s Security Monitoring Computer Events
+
+S I
+
+X X A
+
+A X X
+
+B B B
+
+x
+
+Informat ion Service s Security Monitoring Host Intrusion Prevention Systems (HIPS)
+
+S I
+
+X X A
+
+A A X
+
+B B B
+
+A
+
+Informat ion Service s Security Monitoring Database Events
+
+S I
+
+X X A
+
+A A X
+
+B B B
+
+X
+
+Informat ion Service s Service Delivery Contracts
+
+P M A A A
+
+A A A
+
+A A A
+
+A
+
+Informat ion Service s ITOS PMO
+
+P M A A A
+
+A A A
+
+A
+
+Informat ion Service s ITOS Strategy
+
+P M A A A
+
+A A A
+
+A A A
+
+A
+
+Informat ion Service s ITOS Roadmap
+
+P M A A A
+
+A A A
+
+A A A
+
+A
+
+Informat ion Service s ITOS Knowledge Management
+
+P M A A A
+
+A A A
+
+B B B
+
+A
+
+Informat ion Service s ITOS Service Management
+
+P M X X A
+
+A X X
+
+B B B
+
+A
+
+Informat ion Service s BOSS Risk Assessments
+
+P M X X X
+
+A A A
+
+A A A
+
+A
+
+Informat ion Service s BOSS Process Ownership
+
+P M X X X
+
+A A A
+
+A A A
+
+A
+
+Informat ion Service s BOSS Business Strategy
+
+P M A A A
+
+A A A
+
+A A A
+
+A
+
+Informat ion Service s Service Support Knowledge Repository
+
+P M A A A
+
+A A A
+
+B B B
+
+A
+
+Informat ion Service s Risk Management Governance, Risk Management, and Compliance (GRC)
+
+P M X X X
+
+A X X
+
+A A A
+
+A
+
+A Informat ion Service s Risk Management Disaster Recovery (DR) & Business Continuity (BC) Plans
+
+P M X X X
+
+X X X
+
+B B B
+
+A
+
+Infrastru cture Service s Virtual Infrastructure: Storage Virtualization Block-Based Virtualization Network-Based A C X A A
+
+X X X
+
+B B B
+
+A
+
+Infrastru cture Service s Internal Infrastructure: Network Services Authoritative Time Source
+
+A U
+
+X X X
+
+B B B
+
+A
+
+Infrastru cture Service s Internal Infrastructure: Patch Management Service Discovery
+
+M A
+
+A A A
+
+B B B
+
+A
+
+Infrastru cture Service s Internal Infrastructure: Equipment Maintenance
+
+M A
+
+A A A
+
+B B B
+
+A
+
+Infrastru cture Service s Internal Infrastructure: Storage Services
+
+M P
+
+A A A
+
+B B B
+
+A
+
+A Infrastru cture Service s Virtual Infrastructure: Storage Virtualization Block-Based Virtualization Storage DeviceBased M P X A A
+
+X X X
+
+B B B
+
+A
+
+Infrastru cture Service s Internal Infrastructure: Facility Security Controlled Physical Access Barriers P E
+
+A A A
+
+B B B
+
+A
+
+Infrastru cture Service s Internal Infrastructure: Facility Security Controlled Physical Access Security Patrols P E
+
+A A A
+
+B B B
+
+A
+
+Infrastru cture Service s Internal Infrastructure: Facility Security Controlled Physical Access Electronic Surveillance P E
+
+A A A
+
+B B B
+
+A
+
+A Infrastru cture Service s Internal Infrastructure: Facility Security Controlled Physical Access Physical Authentication P E
+
+A A A
+
+B B B
+
+A
+
+A Infrastru cture Service s Internal Infrastructure: Facility Security Asset Handling Data P E
+
+A A A
+
+B B B
+
+A
+
+A Infrastru cture Service s Internal Infrastructure: Facility Security Asset Handling Storage P E
+
+A A A
+
+B B B
+
+X
+
+Infrastru cture Service s Internal Infrastructure: Facility Security Asset Handling Hardware P E
+
+A A A
+
+B B B
+
+X
+
+A
+
+Infrastru cture Service s Internal Infrastructure: Facility Security Environmental Risk Management Physical Security P E
+
+A A A
+
+B B B
+
+X
+
+Infrastru cture Service s Internal Infrastructure: Facility Security Environmental Risk Management Equipment Location P E
+
+A A A
+
+B B B
+
+X
+
+A Infrastru cture Service s Internal Infrastructure: Facility Security Environmental Risk Management Power Redundancy P E
+
+A A A
+
+B B B
+
+A
+
+A Infrastru cture Service s Internal Infrastructure: Servers
+
+C M
+
+A A A
+
+B B B
+
+X
+
+Infrastru cture Service s Internal Infrastructure: Availability
+
+C P
+
+A A A
+
+B B B
+
+A
+
+Infrastru cture Service s Internal Infrastructure: Network Services Network Segmentation
+
+S C A A A
+
+X X X
+
+B B B
+
+A
+
+Infrastru cture Service s Virtual Infrastructure: Desktop "Client" Virtualization Local
+
+S C X A A
+
+A X X
+
+B B B
+
+A
+
+Infrastru cture Service s Virtual Infrastructure: Desktop "Client" Virtualization Remote Session-Based S C X A A
+
+X X X
+
+B B B
+
+A
+
+Infrastru cture Service s Virtual Infrastructure: Desktop "Client" Virtualization Remote Virtual Machine (VM) Based (Virtual Desktop Infrastructure, VDI) S C
+
+X A A
+
+X X X
+
+B B B
+
+A
+
+Infrastru cture Service s Virtual Infrastructure: Storage Virtualization Block-Based Virtualization Host-Based S C X A A
+
+X X X
+
+B B B
+
+A
+
+Infrastru cture Service s Virtual Infrastructure: Storage Virtualization File-Based Virtualization
+
+S C X A A
+
+X X X
+
+B B B
+
+A
+
+Infrastru cture Service s Virtual Infrastructure: Application Virtualization Client Application Streaming
+
+S C X A A
+
+X X X
+
+B B B
+
+A
+
+Server Application Streaming
+
+S C X X
+
+X X X
+
+B B B
+
+A
+
+Infrastru cture Virtual Infrastructure:
+
+S C X A A
+
+X X X
+
+B B B
+
+A
+
+Service s Virtual Workspaces Infrastru cture Service s Virtual Infrastructure: Server Virtualization Virtual Machines (host based) Full S C X A A
+
+X X X
+
+B B B
+
+A
+
+Paravirtualizatio n S C X A A X X X B B B A
+
+HardwareAssisted S C X A A X X X B B B A
+
+OS Virtualization
+
+S C X A A X X X B B B A
+
+Trusted Platform Module (TPM) Virtualization
+
+S C X X A
+
+X X X
+
+B B B
+
+A
+
+Virtual Memory
+
+S C X A A X X X B B B A
+
+Infrastru cture Service s Virtual Infrastructure: Network Network Address Space IPv4 S C X X X
+
+X X X
+
+B B B
+
+IPv6 S C X X X X X X B B B X
+
+Virtual Local Area Network (VLAN)
+
+S C X A A X X X B B B X
+
+Virtual Network Interface Card (VNIC)
+
+S C X A A
+
+X X X
+
+B B B
+
+X
+
+Infrastru cture Service s Virtual Infrastructure: Database Virtualization
+
+S C X X A
+
+X X X
+
+B B B
+
+Infrastru cture Service s Virtual Infrastructure: Mobile Device Virtualization
+
+S C X A A
+
+X X X
+
+B B B
+
+Infrastru cture Service s Virtual Infrastructure: Smartcard Virtualization
+
+S C X A A
+
+X X X
+
+B B B
+
+Infrastru cture Service s Internal Infrastructure: Patch Management Compliance Monitoring
+
+P M
+
+A A A
+
+B B B
+
+S & RM Privilege Management Infrastructure Privilege Usage Management Privilege Usage Gateway A C A A A
+
+X X X
+
+B B B
+
+X
+
+S & RM Infrastructure Protection Server Whitelisting A C X A A
+
+A X X
+
+B B B
+
+X
+
+A S & RM Infrastructure Protection Server Host Firewall A C X A A
+
+X X X
+
+B B B
+
+A
+
+S & RM Infrastructure Protection Endpoint Host Firewall A C X X A
+
+A X X
+
+B B B
+
+A
+
+A S & RM Infrastructure Protection Endpoint Content Filtering A C X X A
+
+A A X
+
+B B B
+
+A
+
+A S & RM Infrastructure Protection Endpoint Whitelisting A C X A A
+
+A X X
+
+B B B
+
+X
+
+A S & RM Infrastructure Protection Network Content Filtering A C X X A
+
+A X X
+
+B B B
+
+A
+
+A S & RM Infrastructure Protection Network Firewall A C X X A
+
+X X X
+
+B B B
+
+X
+
+A S & RM Infrastructure Protection Network Blacklisting Filtering A C X A A
+
+X X X
+
+B B B
+
+A
+
+A S & RM Infrastructure Protection Application Application Firewall A C X X A
+
+X X X
+
+B B B
+
+A
+
+A S & RM Infrastructure Protection Application Secure Collaboration A C X X A
+
+A X X
+
+B B B
+
+A
+
+A S & RM Infrastructure Protection Application Real-Time Filtering A C X X A
+
+A A X
+
+B B B
+
+A
+
+A S & RM Data Protection Data Lifecycle Management Metadata Control A C X X A
+
+A X X
+
+B B B
+
+A
+
+A S & RM Data Protection Data Lifecycle Management Data Seeding A C X X X
+
+A A X
+
+B B B
+
+A
+
+A S & RM Data Protection Intellectual Property Prevention Digital Rights Management A C A A A
+
+X X X
+
+B B B
+
+A
+
+A S & RM Policies and Standards Role Based Awareness
+
+A C X X X
+
+A A A
+
+A A A
+
+A
+
+A S & RM Governance Risk & Compliance Technical Awareness and Training
+
+A T X X X
+
+X X X
+
+B B B
+
+A
+
+S & RM Governance Risk & Compliance Compliance Management
+
+A U X X X
+
+X X X
+
+B B B
+
+A
+
+S & RM Governance Risk & Compliance Audit Management
+
+A U X X X
+
+X X X
+
+B B B
+
+A
+
+S & RM Threat and Vulnerability Management Compliance Testing Databases A U X X A X X X B B B A
+
+Servers A U X A A X X X B B B A A S & RM Policies and Standards Best Practices & Regulatory Correlation
+
+C A A A A
+
+X X X
+
+A A A
+
+A
+
+A
+
+S & RM InfoSec Management Capability Mapping
+
+C M X X X
+
+X X X
+
+B B B
+
+A
+
+A S & RM Infrastructure Protection Endpoint Inventory Control C M X A A
+
+A X X
+
+B B B
+
+A
+
+A S & RM Data Protection Intellectual Property Prevention Intellectual Property C M X X X
+
+A X X
+
+B B B
+
+A
+
+A S & RM Policies and Standards Operational Security Baselines
+
+C M A A A
+
+A A A
+
+A A A
+
+A
+
+A
+
+Policies and Standards Job Aid Guidelines
+
+C M A A A
+
+A A A
+
+A A A
+
+A
+
+A S & RM Privilege Management Infrastructure Identity Management Domain Unique Identifier I A A A A
+
+A A A
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Identity Management Federated Identity Management (IDM) I A X X A
+
+A A X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Identity Management Identity Provisioning I A X X X
+
+A A X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Identity Management Attribute Provisioning I A X X X
+
+A A X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Authorization Policy Enforcement I A X X X
+
+A A X
+
+B B B
+
+X
+
+S & RM Privilege Management Infrastructure Authorization Policy Definition I A X X X
+
+A A X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Authorization Principal Data Management I A X X X
+
+A A X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Authorization Extensible Access Control Markup Language (XACML) I A
+
+A A A
+
+X X X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Authorization Role Management I A X X X
+
+X X X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Authorization Obligation I A A A A
+
+X X X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Authorization Out of the Box (OTB) Auth I A X A A
+
+X X X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Authentication Security Assertion Markup I A A A A
+
+X X X
+
+B B B
+
+X
+
+Language (SAML) Token S & RM Privilege Management Infrastructure Authentication Risk-Based Authentication I A X X X
+
+X X X
+
+B B B
+
+X
+
+S & RM Privilege Management Infrastructure Authentication Multifactor I A X X A
+
+X X X
+
+B B B
+
+X
+
+S & RM Privilege Management Infrastructure Authentication One-Time Password (OTP) I A A A A
+
+X X X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Authentication Smart Card I A X X A
+
+A A X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Authentication Password Management I A X X X
+
+X X X
+
+B B B
+
+X
+
+S & RM Privilege Management Infrastructure Authentication Biometrics I A X X X
+
+A A X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Authentication Network Authentication I A X A A
+
+X X X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Authentication Single Sign On I A A A A
+
+X X X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Authentication WS-Security I A X X A
+
+X X X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Authentication Middleware Authentication I A X X A
+
+X X X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Authentication Identity Verification I A X X X
+
+X X X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Authentication Out-of-The-Box (OTB) Authentication I A X X A
+
+X X X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Privilege Usage Management Keystroke/Sessi on Logging I A X X X
+
+X X X
+
+B B B
+
+A
+
+S & RM Privilege Management Infrastructure Privilege Usage Management Password Vaulting I A X X A
+
+X X X
+
+B B B
+
+A
+
+S & RM Threat and Vulnerability Management Compliance Testing Network Authentication I A X X A
+
+X X X
+
+B B B
+
+A
+
+A S & RM Infrastructure Protection Endpoint Forensic Tools I R X X X
+
+A A X
+
+B B B
+
+A
+
+A
