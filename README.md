@@ -201,7 +201,7 @@ Ideas for next steps: an LLM-generated instruction set with human spot checks, m
 ## Team
 
 | Member | Roll no. / ID | 
-|---|---|---|
+|---|---|
 | Sanjay Sharma | 2025aa05398 | 
 | M S Raghunandan | 2025aa05153 | 
 | Powar Kartik Umesh | 2025aa05153 | 
