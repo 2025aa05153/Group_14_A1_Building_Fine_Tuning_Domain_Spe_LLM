@@ -204,8 +204,8 @@ Ideas for next steps: an LLM-generated instruction set with human spot checks, m
 |---|---|
 | Sanjay Sharma | 2025aa05398 | 
 | M S Raghunandan | 2025aa05153 | 
-| Powar Kartik Umesh | 2025aa05153 | 
-| K V N Sairaam Reddy | 2025aa05153 | 
+| Powar Kartik Umesh | 2025aa05517 | 
+| K V N Sairaam Reddy | 2025aa05087 | 
 
 
 Contributions are welcome through issues and pull requests. Please keep the notebook runnable top to bottom, re-run it before committing so the stored outputs match the code, and do not commit model weights.
